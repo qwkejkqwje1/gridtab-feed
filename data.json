@@ -62,6 +62,32 @@
       "id": "reddit",
       "items": [
         {
+          "title": "r/technology: глава Nvidia признал связи с иностранными гражданками",
+          "url": "https://www.reddit.com/r/technology/comments/1ym8ska/",
+          "summary": "Дженсен Хуанг на закрытых слушаниях в Конгрессе признал ещё как минимум две связи с иностранными гражданками; история раздулась из личной в вопрос национальной безопасности и доступа к экспортным лицензиям на чипы.",
+          "meta": "r/technology · 29k апвотов · 2,4k комментариев"
+        },
+        {
+          "title": "r/interestingasfuck: кладбище отозванных VW и Audi в пустыне Калифорнии",
+          "url": "https://www.reddit.com/r/interestingasfuck/comments/1ym2bse/",
+          "summary": "Тысячи отозванных после дизельгейта VW и Audi стоят идеальными рядами в калифорнийской пустыне — кадр как из постапокалипсиса, но реальный.",
+          "meta": "r/interestingasfuck · 7,7k апвотов · 685 комментариев",
+          "image": "https://i.redd.it/1hzl1jpn3v7i1.png"
+        },
+        {
+          "title": "r/interestingasfuck: граница Индии и Пакистана светится из космоса",
+          "url": "https://www.reddit.com/r/interestingasfuck/comments/1ymc7pk/",
+          "summary": "Индия установила вдоль границы более 150 000 прожекторов — одна из немногих рукотворных границ, видимых с орбиты.",
+          "meta": "r/interestingasfuck · 4,9k апвотов · 323 комментария",
+          "image": "https://i.redd.it/6md9d2iuvx7i1.png"
+        },
+        {
+          "title": "r/technology: водонагреватель за $15 000 на GPU Nvidia",
+          "url": "https://www.reddit.com/r/technology/comments/1ymkbnn/",
+          "summary": "Греет воду теплом от GPU, параллельно считающих AI-задачи. Тред — смесь восторга от реюза тепла и насмешек над ценой.",
+          "meta": "r/technology · 1,0k апвотов · 192 комментария"
+        },
+        {
           "title": "r/technology: Anna's Archive закрылась после enforcement-акции",
           "url": "https://www.reddit.com/r/technology/comments/1ymkzeg/",
           "summary": "Теневая библиотека объявила о закрытии: операторы потеряли доступ к серверам и большей части донатов, команда в безопасности. Данные в основном забэкаплены волонтёрами, опубликован PGP-ключ для проверки будущих заявлений.",
@@ -84,33 +110,53 @@
           "url": "https://www.reddit.com/r/technology/comments/1ymm5jb/",
           "summary": "CVE-2026-145930: баг в ядерном kTLS даёт локальному пользователю root за секунду и вырывается из Docker на хост. Фиксы вышли 14 декабря во все стабильные ветки — Linux-машины стоит обновить.",
           "meta": "r/technology · ~1 ч назад · 22 комментария"
-        },
-        {
-          "title": "r/selfhosted: «SSH Wrapped» — сотни тысяч попыток входа",
-          "url": "https://www.reddit.com/r/selfhosted/comments/1ymj25w/",
-          "summary": "Автор сделал Spotify Wrapped по SSH-логам: у комментаторов до 683 тыс. попыток входа, боты уже перебирают юзернеймы claude, cursor, gemini, ollama. Вывод треда: ключи, fail2ban и SSH только через Tailscale.",
-          "meta": "r/selfhosted · 502 апвота"
-        },
-        {
-          "title": "r/technology: журналист запросил фото своей машины с камер Flock",
-          "url": "https://www.reddit.com/r/technology/comments/1ym8auv/",
-          "summary": "Из 20 ведомств два прислали 60 фото из 47 мест, снятых сетями других ведомств и магазинов: отказ одного ничего не значит, если сосед делится доступом. Система ошибалась в цвете и марке машины.",
-          "meta": "r/technology · 2,3 тыс. апвотов · 176 комментариев"
-        },
-        {
-          "title": "r/technology: LG признала код с именем RTINGS в прошивке ТВ",
-          "url": "https://www.reddit.com/r/technology/comments/1yme19d/",
-          "summary": "RTINGS нашла в прошивках LG, Samsung, TCL и Hisense детектор именно своего тестового паттерна: judder чинился только для теста, а не для реального контента. Классический бенчмарк-читинг в телевизорах.",
-          "meta": "r/technology · 1,6 тыс. апвотов · 115 комментариев"
-        },
-        {
-          "title": "r/technology: классический Outlook продлили минимум до 2035 года",
-          "url": "https://www.reddit.com/r/technology/comments/1ymkntq/",
-          "summary": "Microsoft продлила поддержку классического Outlook для Windows и перестаёт насильно пересаживать на новый Outlook. Оба клиента будут поддерживать параллельно.",
-          "meta": "r/technology · ~1 ч назад · 44 комментария"
         }
       ],
       "title": "Reddit"
+    },
+    {
+      "id": "freebies",
+      "title": "Халява",
+      "icon": "🎁",
+      "items": [
+        {
+          "title": "Epic: ежедневные mystery-игры — с 17.12 19:00 МСК, окно 24 часа",
+          "url": "https://store.epicgames.com/ru/free-games",
+          "summary": "Epic переключается на ежедневные раздачи: каждая игра бесплатна только сутки, серия до ~2 января. Вторая игра в данных Epic без блокировки России (подтвердится при открытии). Заходить каждый день после 19:00 МСК, карта не нужна.",
+          "meta": "Epic Games · дедлайн каждой — 24 часа · карта не нужна",
+          "badge": "Главная халява"
+        },
+        {
+          "title": "Epic: Skull and Bones Deluxe бесплатно до 17.12 19:00 МСК — но не для России",
+          "url": "https://www.reddit.com/r/FreeGameFindings/comments/1yhm5oy/",
+          "summary": "Самая дорогая раздача дня ($39.99) навсегда в библиотеку, но в России, Беларуси и Китае официально недоступна, нужен аккаунт Ubisoft и постоянный онлайн. Регион аккаунта — на твой риск.",
+          "meta": "r/FreeGameFindings · до 17.12 19:00 МСК · геоблок RU"
+        },
+        {
+          "title": "Steam: Brimstone Brawlers — успеть до 19 декабря",
+          "url": "https://www.reddit.com/r/FreeGameFindings/comments/1ykmb6u/",
+          "summary": "Игра выходит из раннего доступа и становится платной; добавление в библиотеку до 19 декабря сохраняет её навсегда бесплатно. Windows, геоограничений не заявлено.",
+          "meta": "Steam · до 19.12 · карта не нужна"
+        },
+        {
+          "title": "Steam: HideNProp — бесплатно до 19 декабря",
+          "url": "https://www.reddit.com/r/FreeGameFindings/comments/1yk29b7/",
+          "summary": "Пропхант-прятки: с 19 декабря будет стоить $0.99, до этого добавляется бесплатно и остаётся навсегда.",
+          "meta": "Steam · до 19.12 · карта не нужна"
+        },
+        {
+          "title": "Steam: Escape Initiative — бесплатно до 24 декабря",
+          "url": "https://freebees.top/games/escape-initiative-steam",
+          "summary": "Точный платформер: 24.12 становится платным ($7.99), добавление в библиотеку до этой даты — навсегда бесплатно. Требования скромные; безопасный дедлайн 23.12.",
+          "meta": "Steam · до 24.12 · карта не нужна"
+        },
+        {
+          "title": "AI-кредиты без карты: You.com $100, Runable 1 500/день, Junie Lite",
+          "url": "https://www.reddit.com/r/FreeGameFindings/",
+          "summary": "Англоязычные трекеры: You.com даёт $100 API-кредитов без карты, Runable — 1 500 кредитов в день на бесплатном плане, JetBrains Junie Lite бесплатен до 31.12.2026. Геодоступность из России не подтверждена — проверять через твои маршруты.",
+          "meta": "AI-сервисы · без карты · гео проверить"
+        }
+      ]
     },
     {
       "icon": "🌍",
@@ -199,5 +245,49 @@
       "title": "Война в Украине"
     }
   ],
-  "updated": "2026-12-17T02:10:00+03:00"
+  "updated": "2026-12-17T02:55:00+03:00",
+  "preview": [
+    {
+      "section": "GitHub",
+      "icon": "🐙",
+      "title": "tailremote — удалённый рабочий стол на 0,5 МБ",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "note": "Выбор дня: доступ к своему ПК из браузера по Tailscale, виртуальные дисплеи и удалённый UAC."
+    },
+    {
+      "section": "Халява",
+      "icon": "🎁",
+      "title": "Epic: ежедневные mystery-игры с сегодняшнего вечера",
+      "url": "https://store.epicgames.com/ru/free-games",
+      "note": "С 17.12 19:00 МСК каждая игра бесплатна только 24 часа; Россия в данных Epic не заблокирована. Skull and Bones до 19:00 — но официально не для России."
+    },
+    {
+      "section": "Reddit",
+      "icon": "👽",
+      "title": "Глава Nvidia признал связи с иностранными гражданками",
+      "url": "https://www.reddit.com/r/technology/comments/1ym8ska/",
+      "note": "Топ r/technology: 29k апвотов, история ушла в нацбезопасность и экспортные лицензии на чипы."
+    },
+    {
+      "section": "Reddit",
+      "icon": "👽",
+      "title": "Anna's Archive закрылась",
+      "url": "https://www.reddit.com/r/technology/comments/1ymkzeg/",
+      "note": "Теневая библиотека потеряла серверы после enforcement-акции; данные в основном забэкаплены."
+    },
+    {
+      "section": "Мир",
+      "icon": "🌍",
+      "title": "Иран заявил о горящих танкерах в Ормузском проливе",
+      "url": "https://aapnews.aap.com.au/news/iran-says-oil-tankers-on-fire-in-strait-of-hormuz",
+      "note": "Reuters независимо подтвердить не смог — заявление КСИР без названий судов."
+    },
+    {
+      "section": "Война",
+      "icon": "📰",
+      "title": "Обмен пленными 500 на 500 и второй этап",
+      "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/",
+      "note": "Крупнейший обмен; в Беларусь прибыли Уиткофф и Кушнер. Плюс удары по Киеву и Харькову, удар по Пермскому пороховому заводу."
+    }
+  ]
 }
