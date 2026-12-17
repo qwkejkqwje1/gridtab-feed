@@ -10,49 +10,65 @@
           "meta": "≈+2,3–3,8 тыс. ★/сутки · всего ≈8,8 тыс. · C · Windows x64, portable",
           "summary": "Нативный хост со своим WebRTC-стеком: доступ из любого браузера по Tailscale или LAN, до 120 fps, виртуальные дисплеи, удалённая разблокировка и UAC на Windows. Проекту две недели, один автор — сначала тест на своей сети.",
           "title": "LewisOrton/tailremote — удалённый рабочий стол на 0,5 МБ",
-          "url": "https://github.com/LewisOrton/tailremote"
+          "url": "https://github.com/LewisOrton/tailremote",
+          "score": 5,
+          "isNew": true
         },
         {
           "meta": "≈+2,8–3,9 тыс. ★/сутки · всего ≈188 тыс. · TypeScript · Windows установщики",
           "summary": "Десктопное приложение для параллельного запуска нескольких кодинг-агентов (Claude Code, Codex и др. на своей подписке), каждый в отдельном git worktree, с ревью результатов. Рост взрывной, это обёртка-оркестратор, а не своя модель.",
           "title": "stablyai/orca — оркестратор кодинг-агентов",
-          "url": "https://github.com/stablyai/orca"
+          "url": "https://github.com/stablyai/orca",
+          "score": 4,
+          "isNew": true
         },
         {
           "meta": "≈+2,9–3,2 тыс. ★/сутки · всего ≈108 тыс. · TypeScript · Windows, нужен Node 22+ и FFmpeg",
           "summary": "Открытый AI-видеоредактор от HeyGen: сцены описываются HTML/CSS/JS, рендер в детерминированный MP4 локально, есть Studio в браузере и десктопное приложение. Держится в топе несколько дней.",
           "title": "heygen-com/hyperframes — AI-видео из HTML",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "url": "https://github.com/heygen-com/hyperframes",
+          "score": 3,
+          "isNew": true
         },
         {
           "meta": "≈+1,7–2,8 тыс. ★/сутки · всего ≈17,8 тыс. · Python · Windows через PowerShell/WSL2 + Docker",
           "summary": "Разведка, эксплуатация, повышение привилегий и C2 в изолированной Kali-песочнице через Docker Compose. Только для авторизованных тестов, стек тяжёлый.",
           "title": "BitterSecurity/Decepticon — автономный red-team агент",
-          "url": "https://github.com/BitterSecurity/Decepticon"
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "score": 3,
+          "isNew": true
         },
         {
           "meta": "≈+1,5–1,9 тыс. ★/сутки · всего ≈12–13 тыс. · Rust · Windows основная платформа",
           "summary": "Альтернатива Explorer: вкладки, две панели, архивы как папки, превью по пробелу, операции не блокируют интерфейс. Качать только из Releases/winget/Scoop — есть фейковый сайт с майнером.",
           "title": "gelenmedya/rustyfiles — файловый менеджер на Rust",
-          "url": "https://github.com/gelenmedya/rustyfiles"
+          "url": "https://github.com/gelenmedya/rustyfiles",
+          "score": 4,
+          "isNew": true
         },
         {
           "meta": "≈+0,9 тыс. ★/сутки · всего ≈11,7 тыс. · Rust · Windows x64/arm64",
           "summary": "VS Code, переписанный как нативное приложение на Rust/GPUI; расширения работают в родном extension host, ставятся из Open VSX. Первый стабильный Windows-билд вышел 13.12, CI на Windows пока ручной.",
           "title": "rokartur/rscode — VS Code без Electron",
-          "url": "https://github.com/rokartur/rscode"
+          "url": "https://github.com/rokartur/rscode",
+          "score": 4,
+          "isNew": true
         },
         {
           "meta": "≈+0,6–0,8 тыс. ★/сутки · всего ≈2,6 тыс. · Rust · Windows .exe x64/ARM64",
           "summary": "Быстрый клиент Microsoft Teams на GPUI: вход без одобрения админа, офлайн-поиск, звонки; заявлен паритет с официальным ~87%. Неофициальный, зависит от недокументированных API Microsoft.",
           "title": "danieldaeschle/rusty-teams — нативный клиент Teams",
-          "url": "https://github.com/danieldaeschle/rusty-teams"
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "score": 3,
+          "isNew": true
         },
         {
           "meta": "+521 ★/сутки · всего ≈1,9 тыс. · C# · Windows x64/Arm64, WinGet",
           "summary": "Редактор на Roslyn, свой отладчик с Hot Reload, профайлеры, XAML-инструменты и MCP-сервер для кодинг-агентов. Проект молодой, версия 0.5.x.",
           "title": "Zaneris/passenger — IDE для C#/.NET на Avalonia",
-          "url": "https://github.com/Zaneris/passenger"
+          "url": "https://github.com/Zaneris/passenger",
+          "score": 2,
+          "isNew": true
         }
       ],
       "title": "GitHub"
@@ -65,51 +81,75 @@
           "title": "r/technology: глава Nvidia признал связи с иностранными гражданками",
           "url": "https://www.reddit.com/r/technology/comments/1ym8ska/",
           "summary": "Дженсен Хуанг на закрытых слушаниях в Конгрессе признал ещё как минимум две связи с иностранными гражданками; история раздулась из личной в вопрос национальной безопасности и доступа к экспортным лицензиям на чипы.",
-          "meta": "r/technology · 29k апвотов · 2,4k комментариев"
+          "meta": "r/technology · 29k апвотов · 2,4k комментариев",
+          "score": 4,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/interestingasfuck: кладбище отозванных VW и Audi в пустыне Калифорнии",
           "url": "https://www.reddit.com/r/interestingasfuck/comments/1ym2bse/",
           "summary": "Тысячи отозванных после дизельгейта VW и Audi стоят идеальными рядами в калифорнийской пустыне — кадр как из постапокалипсиса, но реальный.",
           "meta": "r/interestingasfuck · 7,7k апвотов · 685 комментариев",
-          "image": "https://i.redd.it/1hzl1jpn3v7i1.png"
+          "image": "https://i.redd.it/1hzl1jpn3v7i1.png",
+          "score": 3,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/interestingasfuck: граница Индии и Пакистана светится из космоса",
           "url": "https://www.reddit.com/r/interestingasfuck/comments/1ymc7pk/",
           "summary": "Индия установила вдоль границы более 150 000 прожекторов — одна из немногих рукотворных границ, видимых с орбиты.",
           "meta": "r/interestingasfuck · 4,9k апвотов · 323 комментария",
-          "image": "https://i.redd.it/6md9d2iuvx7i1.png"
+          "image": "https://i.redd.it/6md9d2iuvx7i1.png",
+          "score": 3,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/technology: водонагреватель за $15 000 на GPU Nvidia",
           "url": "https://www.reddit.com/r/technology/comments/1ymkbnn/",
           "summary": "Греет воду теплом от GPU, параллельно считающих AI-задачи. Тред — смесь восторга от реюза тепла и насмешек над ценой.",
-          "meta": "r/technology · 1,0k апвотов · 192 комментария"
+          "meta": "r/technology · 1,0k апвотов · 192 комментария",
+          "score": 3,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/technology: Anna's Archive закрылась после enforcement-акции",
           "url": "https://www.reddit.com/r/technology/comments/1ymkzeg/",
           "summary": "Теневая библиотека объявила о закрытии: операторы потеряли доступ к серверам и большей части донатов, команда в безопасности. Данные в основном забэкаплены волонтёрами, опубликован PGP-ключ для проверки будущих заявлений.",
-          "meta": "r/technology · ~1 ч назад · 36 комментариев"
+          "meta": "r/technology · ~1 ч назад · 36 комментариев",
+          "score": 5,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/interestingasfuck: шредерные документы восстанавливают по скану обрезков",
           "url": "https://www.reddit.com/r/interestingasfuck/comments/1ylt7kt/",
           "summary": "Вирусное демо: четыре документа после перекрёстного шредера якобы восстановили за 20 минут по одному скану разложенных обрезков. Оговорка: видео — презентация результата, а не процесса, независимой проверки нет.",
-          "meta": "r/interestingasfuck · ~30 тыс. апвотов · 2,5 тыс. комментариев"
+          "meta": "r/interestingasfuck · ~30 тыс. апвотов · 2,5 тыс. комментариев",
+          "score": 4,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/technology: лидеры предупреждают об AI-катастрофе «в ближайшие месяцы»",
           "url": "https://www.reddit.com/r/technology/comments/1ym42z5/",
           "summary": "На G20 президент Финляндии Стубб заявил, что ждёт AI-катастрофу в ближайшие полгода, британский премьер сократил срок до «месяцев, возможно недель». Обязывающего механизма у G20 при этом нет.",
-          "meta": "r/technology · 8,7 тыс. апвотов · 2,5 тыс. комментариев"
+          "meta": "r/technology · 8,7 тыс. апвотов · 2,5 тыс. комментариев",
+          "score": 5,
+          "isNew": true,
+          "vpn": true
         },
         {
           "title": "r/technology: Linux «Dirty Wrap» — 0-day во всех ядрах с 2018 года",
           "url": "https://www.reddit.com/r/technology/comments/1ymm5jb/",
           "summary": "CVE-2026-145930: баг в ядерном kTLS даёт локальному пользователю root за секунду и вырывается из Docker на хост. Фиксы вышли 14 декабря во все стабильные ветки — Linux-машины стоит обновить.",
-          "meta": "r/technology · ~1 ч назад · 22 комментария"
+          "meta": "r/technology · ~1 ч назад · 22 комментария",
+          "score": 4,
+          "isNew": true,
+          "vpn": true
         }
       ],
       "title": "Reddit"
@@ -120,41 +160,74 @@
       "icon": "🎁",
       "items": [
         {
-          "title": "Epic: ежедневные mystery-игры — с 17.12 19:00 МСК, окно 24 часа",
-          "url": "https://store.epicgames.com/ru/free-games",
-          "summary": "Epic переключается на ежедневные раздачи: каждая игра бесплатна только сутки, серия до ~2 января. Вторая игра в данных Epic без блокировки России (подтвердится при открытии). Заходить каждый день после 19:00 МСК, карта не нужна.",
-          "meta": "Epic Games · дедлайн каждой — 24 часа · карта не нужна",
-          "badge": "Главная халява"
+          "title": "Groq — бесплатный API без карты: 1 000 запросов/день",
+          "url": "https://console.groq.com/docs/rate-limits",
+          "summary": "GPT-OSS 120B/20B, Qwen, Whisper: 30 запр/мин, 1 000/день, 200 тыс. токенов/день на модель. Карта не нужна, OpenAI-совместимый API — быстрый бесплатный инференс и распознавание речи для своих проектов.",
+          "meta": "AI API · без карты · лимит возобновляемый",
+          "badge": "Главная халява",
+          "score": 5,
+          "vpn": true,
+          "isNew": true
         },
         {
-          "title": "Epic: Skull and Bones Deluxe бесплатно до 17.12 19:00 МСК — но не для России",
-          "url": "https://www.reddit.com/r/FreeGameFindings/comments/1yhm5oy/",
-          "summary": "Самая дорогая раздача дня ($39.99) навсегда в библиотеку, но в России, Беларуси и Китае официально недоступна, нужен аккаунт Ubisoft и постоянный онлайн. Регион аккаунта — на твой риск.",
-          "meta": "r/FreeGameFindings · до 17.12 19:00 МСК · геоблок RU"
+          "title": "Cloudflare Workers AI — 10 000 нейронов/день бесплатно",
+          "url": "https://developers.cloudflare.com/workers-ai/",
+          "summary": "GPT-OSS 120B, Llama 3.3 70B, Whisper, Flux (~170 картинок/день), сброс в 00:00 UTC, карта не нужна, при исчерпании просто отказ без автосписаний. У тебя уже есть Cloudflare — AI прямо в воркерах.",
+          "meta": "AI API · без карты · ~$0,11/день эквивалент",
+          "score": 5,
+          "isNew": true
         },
         {
-          "title": "Steam: Brimstone Brawlers — успеть до 19 декабря",
-          "url": "https://www.reddit.com/r/FreeGameFindings/comments/1ykmb6u/",
-          "summary": "Игра выходит из раннего доступа и становится платной; добавление в библиотеку до 19 декабря сохраняет её навсегда бесплатно. Windows, геоограничений не заявлено.",
-          "meta": "Steam · до 19.12 · карта не нужна"
+          "title": "You.com — $100 бесплатных API-кредитов без карты",
+          "url": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
+          "summary": "Крупнейший разовый API-кредит декабря по трекерам. Геодоступность из России не подтверждена — проверять через свои маршруты. $100 на поисковый/LLM API — реальная сумма для экспериментов.",
+          "meta": "AI кредиты · $100 · без карты · гео проверить",
+          "score": 4,
+          "vpn": true,
+          "isNew": true
         },
         {
-          "title": "Steam: HideNProp — бесплатно до 19 декабря",
-          "url": "https://www.reddit.com/r/FreeGameFindings/comments/1yk29b7/",
-          "summary": "Пропхант-прятки: с 19 декабря будет стоить $0.99, до этого добавляется бесплатно и остаётся навсегда.",
-          "meta": "Steam · до 19.12 · карта не нужна"
+          "title": "OpenRouter :free — 25+ бесплатных моделей одним ключом",
+          "url": "https://openrouter.ai/models?max_price=0",
+          "summary": "20 запр/мин, 50/день без карты; до 1 000/день после покупки кредитов на $10 суммарно. Подвох: бесплатные провайдеры могут логировать промпты — настраивается.",
+          "meta": "AI API · без карты · включая muse-ember-1.1:free",
+          "score": 4,
+          "isNew": true
         },
         {
-          "title": "Steam: Escape Initiative — бесплатно до 24 декабря",
-          "url": "https://freebees.top/games/escape-initiative-steam",
-          "summary": "Точный платформер: 24.12 становится платным ($7.99), добавление в библиотеку до этой даты — навсегда бесплатно. Требования скромные; безопасный дедлайн 23.12.",
-          "meta": "Steam · до 24.12 · карта не нужна"
+          "title": "Кодинг-агенты бесплатно: Copilot Free, Antigravity, Jules, Junie Lite",
+          "url": "https://perq.sh/packs/free-ai-coding-agents-pack",
+          "summary": "GitHub Copilot Free — 2 000 дополнений + 50 чат-запросов/мес без карты, на твоём аккаунте самый беспроблемный. Antigravity и Jules — Google, из России официально недоступны; Junie Lite бесплатен до 31.12.2026.",
+          "meta": "Кодинг-агенты · без карты · Google геоблок RU",
+          "score": 4,
+          "vpn": true,
+          "isNew": true
         },
         {
-          "title": "AI-кредиты без карты: You.com $100, Runable 1 500/день, Junie Lite",
-          "url": "https://www.reddit.com/r/FreeGameFindings/",
-          "summary": "Англоязычные трекеры: You.com даёт $100 API-кредитов без карты, Runable — 1 500 кредитов в день на бесплатном плане, JetBrains Junie Lite бесплатен до 31.12.2026. Геодоступность из России не подтверждена — проверять через твои маршруты.",
-          "meta": "AI-сервисы · без карты · гео проверить"
+          "title": "Runable — 1 500 кредитов каждый день без карты",
+          "url": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
+          "summary": "Агентная платформа: 1 500 кредитов/день, кап 15 000/месяц, ежедневный сброс. Бесплатная агентная квота для рутины и прототипов.",
+          "meta": "AI-агенты · без карты · сброс ежедневно",
+          "score": 3,
+          "vpn": true,
+          "isNew": true
+        },
+        {
+          "title": "Oracle Cloud Always Free — VPS навсегда, но нужна зарубежная карта",
+          "url": "https://signup.oraclecloud.com",
+          "summary": "2 ARM OCPU / 12 ГБ RAM + 200 ГБ диска + 10 ТБ трафика/мес без срока. Подвохи: настоящая Visa/Mastercard обязательна, idle-инстансы могут отобрать. Если карта есть — лучший бесплатный сервер под узел/сервисы.",
+          "meta": "VPS · навсегда · нужна карта",
+          "score": 3,
+          "isNew": true
+        },
+        {
+          "title": "Заработок: huntr AI bug bounty $15 000 и онлайн-хакатоны",
+          "url": "https://notholy.com/en/blog/how-to-report-to-huntr-ai-bug-bounty",
+          "summary": "huntr (Palo Alto): челлендж против AI-агента, пот $15 000 до 02.01, выплаты через Stripe. Хакатоны: Dark Factory $3 500 до 21.12, Fireworks до $100K до 20.12. Многие Devpost прямо исключают резидентов России — читать правила, вывод призов из РФ отдельная боль.",
+          "meta": "Заработок · дедлайны 20.12–02.01 · приз не гарантирован",
+          "score": 3,
+          "vpn": true,
+          "isNew": true
         }
       ]
     },
@@ -166,37 +239,52 @@
           "meta": "AAP/Reuters · 16.12",
           "summary": "ВМС КСИР заявили, что два танкера взорвались при перевалке нефти, ещё два — на минах, и объявили «новую фазу управления» судоходством. Reuters независимо подтвердить не смог, названия судов не названы.",
           "title": "Иран заявил о четырёх горящих танкерах в Ормузском проливе",
-          "url": "https://aapnews.aap.com.au/news/iran-says-oil-tankers-on-fire-in-strait-of-hormuz"
+          "url": "https://aapnews.aap.com.au/news/iran-says-oil-tankers-on-fire-in-strait-of-hormuz",
+          "score": 5,
+          "isNew": true,
+          "image": "https://aapnews.imgdeliver.net/article-assets/20261217081240/53767e8d-4f11-4703-9f5c-4937ee243290.jpg"
         },
         {
           "meta": "Fox News / ООН · 16.12",
           "summary": "По данным ООН, снаряд ЦАХАЛ попал по позиции UNDOF у горы Хермон: четверо погибших непальских миротворцев, 12 раненых. Израиль заявил о непреднамеренном попадании, извинился перед Непалом и начал расследование.",
           "title": "Израильский снаряд убил четырёх миротворцев ООН в Сирии",
-          "url": "https://foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+          "url": "https://foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+          "score": 4,
+          "isNew": true,
+          "vpn": true
         },
         {
           "meta": "Reuters · 16.12",
           "summary": "Рынок почти в 2 млрд человек, товарооборот сторон — более €180 млрд в год. Ратификация займёт три-четыре месяца, соглашение может заработать к середине 2027 года.",
           "title": "ЕС и Индия подписали соглашение о свободной торговле",
-          "url": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/"
+          "url": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/",
+          "score": 3,
+          "isNew": true,
+          "vpn": true
         },
         {
           "meta": "Korea JoongAng Daily/Yonhap · 16.12",
           "summary": "Южная Корея сообщила о нескольких снарядах, включая баллистические ракеты малой дальности, из района Чонджу. Это третий день запусков за неделю.",
           "title": "Северная Корея запустила баллистические ракеты в сторону Жёлтого моря",
-          "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
+          "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
+          "score": 3,
+          "isNew": true
         },
         {
           "meta": "AP · 15–16.12",
           "summary": "AP после поездки в Дарфур сообщил о смертях детей от недоедания; по оценке IPC голодают более 40% населения. ООН получила лишь 51% от запрошенных на 2026 год $2,9 млрд.",
           "title": "В Судане почти 20 млн человек испытывают нехватку продовольствия",
-          "url": "https://www.reflector.com/news/national/takeaways-from-aps-reporting-on-sudans-worsening-hunger-crisis/article_2a4e259a-b581-5cee-a658-b8d8832ba622.html"
+          "url": "https://www.reflector.com/news/national/takeaways-from-aps-reporting-on-sudans-worsening-hunger-crisis/article_2a4e259a-b581-5cee-a658-b8d8832ba622.html",
+          "score": 3,
+          "isNew": true
         },
         {
           "meta": "Обзор саммита · 15–16.12",
           "summary": "«Доральская декларация» — рост за счёт частного сектора, меньше регулирования, развитие ИИ. Бразилия текст не поддержала из-за отсутствия климата и исключения Южной Африки.",
           "title": "Саммит G20 в Майами завершился декларацией без поддержки Бразилии",
-          "url": "https://www.theoceaniacables.com/g20-ends-in-miami-with-declaration-deals-and-uk-handover/"
+          "url": "https://www.theoceaniacables.com/g20-ends-in-miami-with-declaration-deals-and-uk-handover/",
+          "score": 2,
+          "isNew": true
         }
       ],
       "title": "Мир"
@@ -209,43 +297,56 @@
           "meta": "Just Security, обзор Reuters/BBC · 16.12",
           "summary": "15 декабря в Беларуси Россия и Украина обменяли по 500 военнопленных, 16 декабря прошёл второй этап (точное число стороны единообразно не подтвердили). В Беларусь прибыли спецпосланники США Уиткофф и Кушнер.",
           "title": "Крупнейший обмен пленными: 500 на 500, второй этап 16 декабря",
-          "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
+          "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/",
+          "score": 5,
+          "isNew": true
         },
         {
           "meta": "Frontline Compass · 16.12",
           "summary": "По данным мэра Кличко, баллистические ракеты ударили по Киеву около 21:00; повреждены дорога, остановка и тепломагистраль в Оболонском районе. Минобороны России заявило об ударах по оборонной и энергетической инфраструктуре.",
           "title": "Ракетный удар по Киеву вечером 15 декабря: 7 погибших, 20 раненых",
-          "url": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-16/"
+          "url": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-16/",
+          "score": 5,
+          "isNew": true
         },
         {
           "meta": "Shelter / данные ОВА · 16.12",
           "summary": "Серия ракетных и дроновых ударов по нескольким районам, дрон попал по территории рынка в Салтовском районе. Цифры жертв между источниками расходятся и уточняются.",
           "title": "Дневные удары по Харькову 16 декабря: погибли как минимум трое",
-          "url": "https://shelter.in.ua/en/war-in-ukraine/russian-forces-attack-apartment-buildings-and-a-market-in-kharkiv-with-missiles-and-drones-killing-four-and-injuring-more-than-30-people"
+          "url": "https://shelter.in.ua/en/war-in-ukraine/russian-forces-attack-apartment-buildings-and-a-market-in-kharkiv-with-missiles-and-drones-killing-four-and-injuring-more-than-30-people",
+          "score": 4,
+          "isNew": true
         },
         {
           "meta": "Frontline Compass · 16.12",
           "summary": "Генштаб ВСУ заявил о поражении завода примерно в 1 500 км от границы; губернатор Махонин подтвердил ракетную атаку на промышленный объект, один погибший и семь раненых сотрудников. Масштаб повреждений независимо не подтверждён.",
           "title": "Удар по Пермскому пороховому заводу",
-          "url": "https://thefrontlinecompass.com/news/ukraine-strikes-perm-powder-plant-missile-propellant/"
+          "url": "https://thefrontlinecompass.com/news/ukraine-strikes-perm-powder-plant-missile-propellant/",
+          "score": 4,
+          "isNew": true
         },
         {
           "meta": "Just Security, обзор Reuters · 16.12",
           "summary": "В интервью Reuters Зеленский заявил, что готов уйти и не баллотироваться снова, если Россия прекратит войну; для выборов нужно перемирие на 60–90 дней. Трамп ответил скептически.",
           "title": "Зеленский заявил о готовности уйти, если это завершит войну",
-          "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
+          "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/",
+          "score": 4,
+          "isNew": true
         },
         {
           "meta": "ISW · 15.12",
           "summary": "Генштаб ВСУ насчитал 190 боестолкновений, больше всего на Константиновском и Покровском направлениях. ISW отметил локальное продвижение российских сил южнее Доброполья без крупных изменений линии фронта.",
           "title": "Фронт: 190 боестолкновений за 15 декабря",
-          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/"
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
+          "score": 3,
+          "isNew": true,
+          "image": "https://understandingwar.org/wp-content/uploads/2026/12/Russo-Ukrainian-War-December-15-2026.webp"
         }
       ],
       "title": "Война в Украине"
     }
   ],
-  "updated": "2026-12-17T02:55:00+03:00",
+  "updated": "2026-12-17T03:15:00+03:00",
   "preview": [
     {
       "section": "GitHub",
@@ -257,9 +358,9 @@
     {
       "section": "Халява",
       "icon": "🎁",
-      "title": "Epic: ежедневные mystery-игры с сегодняшнего вечера",
-      "url": "https://store.epicgames.com/ru/free-games",
-      "note": "С 17.12 19:00 МСК каждая игра бесплатна только 24 часа; Россия в данных Epic не заблокирована. Skull and Bones до 19:00 — но официально не для России."
+      "title": "Groq и Cloudflare Workers AI — бесплатный AI без карты",
+      "url": "https://console.groq.com/docs/rate-limits",
+      "note": "Groq: 1 000 запросов/день; Cloudflare: 10 000 нейронов/день в твоих воркерах. Плюс You.com $100 кредитов."
     },
     {
       "section": "Reddit",
