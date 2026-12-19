@@ -1,375 +1,390 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026-12-18T14:05:00+03:00",
+  "date": "2026-12-19",
   "preview": [
     {
-      "section": "GitHub",
       "icon": "🐙",
-      "title": "prism-download-manager — менеджер загрузок на Rust+Tauri",
-      "url": "https://github.com/FortoGraphy/prism-download-manager",
-      "note": "Выбор дня: Windows, торренты через SOCKS5 и передача файлов по локалке без облаков."
+      "note": "Выбор дня: история загрузки за 30 дней, температуры, кто держит файл/порт, портативная версия.",
+      "section": "GitHub",
+      "title": "Ray-lea/Argus — диспетчер задач на Rust только для Windows",
+      "url": "https://github.com/Ray-lea/Argus"
     },
     {
-      "section": "Reddit",
       "icon": "👽",
-      "title": "Mistral NemoChonk 95B в r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn7sde/",
-      "note": "Открытая модель на 63 ГБ, которая реально влезает в домашнее железо; цифры пока вендорные."
+      "note": "Apache 2.0, одна потребительская видеокарта; первые сутки, независимой проверки мало.",
+      "section": "Reddit",
+      "title": "r/LocalLLaMA: Muse Glimmer 1.5 — локальная модель 30B",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yo6cp1/museglimmer15/"
     },
     {
-      "section": "Халява",
       "icon": "🎁",
-      "title": "You.com: $100 на поисковый API без карты",
-      "url": "https://about.you.com/pricing",
-      "note": "~20 000 запросов для агентов плюс бесплатный MCP-профиль на 100 запросов в день."
+      "note": "Без карты и дедлайна; лимиты не опубликованы, данные уходят китайскому провайдеру.",
+      "section": "Халява",
+      "title": "Z.ai: три Flash-модели бесплатно в API",
+      "url": "https://docs.z.ai/guides/overview/pricing?utm_source=chatgpt.com"
     },
     {
-      "section": "Мир",
+      "icon": "🎁",
+      "note": "Кредиты не сгорают, но лимит $5/день и вход только Google/GitHub.",
+      "section": "Халява",
+      "title": "Hive: $20 кредитов кодинг-агентам без карты",
+      "url": "https://hive.codes/docs/account/usage-and-billing"
+    },
+    {
       "icon": "🌍",
-      "title": "Иран за сутки поразил не менее восьми танкеров — источники Reuters",
-      "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
-      "note": "Максимум атак за день с начала войны; Тегеран не комментировал."
+      "note": "Срок Гутерриша истекает 31 декабря, консенсуса нет — Reuters.",
+      "section": "Мир",
+      "title": "Совбез ООН не выбрал нового генсека, ищет временного",
+      "url": "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/"
     },
     {
-      "section": "Война в Украине",
       "icon": "📰",
-      "title": "Заявление об атаке на Крымский мост",
-      "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
-      "note": "Движение приостановлено по словам Аксёнова; ущерб не подтверждён."
-    },
-    {
-      "section": "Халява",
-      "icon": "🎁",
-      "title": "Junie Lite бесплатно до 31 декабря",
-      "url": "https://junie.jetbrains.com/",
-      "note": "Самый срочный дедлайн дня: бесплатный кодинг-агент JetBrains до конца года."
+      "note": "Заявление украинской стороны по ISW; Кремль публично не прокомментировал, соглашения нет.",
+      "section": "Война в Украине",
+      "title": "Зеленский предложил прекращение огня 24.12–08.01",
+      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-18-2026/"
     }
   ],
   "sections": [
     {
-      "id": "github",
-      "title": "GitHub",
       "icon": "🐙",
+      "id": "github",
       "items": [
         {
-          "title": "FortoGraphy/prism-download-manager — менеджер загрузок на Rust+Tauri",
-          "url": "https://github.com/FortoGraphy/prism-download-manager",
-          "summary": "Альтернатива IDM: до 32 соединений, интеграция с браузером, видео/MP3, торренты, crash-safe resume. В 1.4.0 добавили Prism Send — передачу файлов по локальной сети по протоколу LocalSend, шифрованно и с PIN (пока beta). Windows-релиз подтверждён, торренты и обновления умеют ходить через SOCKS5 — прямо под твой прокси-стек. Проект молодой, независимых тестов скорости нет.",
-          "meta": "+278 ★ сегодня · всего ~5,5 тыс. · Rust/Tauri · Windows есть",
-          "score": 5,
+          "badge": "Выбор дня",
           "isNew": true,
-          "badge": "Выбор дня"
+          "meta": "+1 537 ★ за 17.12 (GhTrends) · всего 26 791 · Rust · Windows 10/11, портативная версия есть",
+          "score": 5,
+          "summary": "Только Windows 10/11: история загрузки за 30 дней с «перемоткой» к моменту тормозов, температуры/мощность/GPU, кто держит файл или порт, SMART, MCP для локальных AI (read-only, по умолчанию выкл.). Есть инсталлятор и портативная версия, 14 релизов; Authenticode-подпись пока тестовая. Создан в октябре 2026, держится несколько дней; заявленная скорость против штатного диспетчера — измерения автора. Цифра прироста — за полный день 17.12 по GhTrends, в официальный топ-13 GitHub проект не попал: тренд GitHub ≠ чистый рейтинг по звёздам.",
+          "title": "Ray-lea/Argus — диспетчер задач нового поколения на Rust",
+          "url": "https://github.com/Ray-lea/Argus"
         },
         {
-          "title": "Zaneris/passenger — бесплатная IDE для C#/.NET",
-          "url": "https://github.com/Zaneris/passenger",
-          "summary": "Step-back debugging с записью выполнения, Hot Reload, CPU/memory профайлер, инструменты БД, live XAML-превью, Godot и MCP для кодинг-агентов. Windows подтверждён: установщик x64/Arm64 без админа, portable zip, winget; версия 0.5.7 от 16.12. Честно: pre-1.0, ~145 открытых issues, установщик ~300 МБ.",
-          "meta": "+386 ★ сегодня · всего 2 274 · C#/.NET, Avalonia · Windows есть",
+          "isNew": true,
+          "meta": "+1 321 ★ за 17.12 (GhTrends) · всего 11 344 · C · Windows есть",
           "score": 4,
-          "isNew": true
+          "summary": "Хост ~0,5 МБ, клиент — любой браузер по ссылке/QR, аппаратный HEVC до 120 fps, работает поверх Tailscale/LAN. Windows setup 0,52 МБ и портативный zip. По профилю тебе ближе всех, но сырость честная: 43–69 открытых issues, баги буфера обмена Windows (теряет файлы при мульти-копировании, зависание вставки), UAC-промпт может не показываться. Ставить пока только на свои машины. Прирост — за 17.12 по GhTrends.",
+          "title": "LewisOrton/tailremote — удалённый рабочий стол поверх Tailscale, 0,5 МБ",
+          "url": "https://github.com/LewisOrton/tailremote"
         },
         {
-          "title": "BitterSecurity/Decepticon — автономный red-team агент",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "summary": "Цепочки от разведки и эксплуатации до privilege escalation, lateral movement и C2: 16 специализированных агентов в изолированной Kali-песочнице через Docker Compose. Держится в топе с 16.12. Нативного Windows нет — только Docker/WSL; заявления про «98% на XBOW» авторские, инструмент двойного назначения, запускать только в изоляции.",
-          "meta": "+1 419 ★ сегодня · всего 19 514 · Python · Windows через Docker/WSL",
+          "isNew": true,
+          "meta": "+3 107 ★ за 24 ч к 09:01 UTC 19.12 (UpCurrent) · всего ~31,8–32,1 тыс. · Python · Windows preview",
           "score": 3,
-          "isNew": false
+          "summary": "Говоришь — агент кликает по экрану; модель любая, включая локальную через Ollama, есть dry-run превью кликов. Windows MSI есть, но preview и без подписи, основная платформа автора — не Windows (но не macOS-only). Репозиторий создан 15.12: аномальный рост четырёхдневного проекта, хайп-волна клонов Skydive. Экран и голос уходят выбранной модели — приватность смотреть внимательно.",
+          "title": "walidboulanouar/freefall — голосовой screen-агент",
+          "url": "https://github.com/walidboulanouar/freefall"
         },
         {
-          "title": "danieldaeschle/rusty-teams — нативный клиент Teams на Rust",
-          "url": "https://github.com/danieldaeschle/rusty-teams",
-          "summary": "Быстрый клиент Microsoft Teams без Electron: чаты, каналы и звонки через веб-API без admin consent. В топе третий день. Честно: релизы в основном nightly pre-release («Not a release» прямо в описании), стабильного релиза нет, issues уже за тысячу.",
-          "meta": "+670 ★ сегодня · всего 3 174 · Rust/GPUI",
-          "score": 3,
-          "isNew": false
-        },
-        {
-          "title": "horizon-rust/horizon — Minecraft, переписанный на Rust",
-          "url": "https://github.com/horizon-rust/horizon",
-          "summary": "Minecraft: Java Edition, переписанный с нуля на Rust: существующие миры и подключение к vanilla/Horizon-серверам, ассеты из легально купленной копии. В топе с 14.12, рост замедляется; заявления о совместимости авторские, Windows-релиз отдельно не проверял. Цифра +1 040 у части трекеров — устаревшая, от 16.12.",
-          "meta": "+539 ★ сегодня · всего ~15,2 тыс. · Rust",
-          "score": 3,
-          "isNew": false
-        },
-        {
-          "title": "storytold/pdfcraft — PDF-читалка и редактор на чистом Rust",
-          "url": "https://github.com/storytold/pdfcraft",
-          "summary": "Офлайн, без аккаунта и телеметрии: правка страниц, формы, шифрование до AES-256, OCR и CLI. Windows заявлен в списке платформ, но конкретный бинарник в releases не проверял; заявления про рендер и OCR — авторские. Прирост по трекерам +164…+199 в зависимости от времени снимка.",
-          "meta": "+164…199 ★ сегодня · всего ~23,9 тыс. · Rust · Windows заявлен",
+          "isNew": true,
+          "meta": "+1 457 ★ за 17.12 (GhTrends) · всего 5 927 · JavaScript/Electron · Windows есть",
           "score": 4,
-          "isNew": true
+          "summary": "Голос/текст управляют десктопом: вход через ChatGPT-план, свой API-ключ или полностью офлайн (Ollama + Whisper). Windows: подписанный инсталлятор и ZIP, голос из коробки — из тройки Skydive-клонов для Windows выглядит самым готовым. Но создан 14.12, пять дней от роду и уже 12 релизов: темп бешеный, сырость соответствующая. Прирост — за 17.12 по GhTrends.",
+          "title": "saadkamal/opensky — управление десктопом голосом, есть полностью локальный режим",
+          "url": "https://github.com/saadkamal/opensky"
         },
         {
+          "isNew": true,
+          "meta": "+334…1 011 ★ за 24 ч (трекеры расходятся) · всего ~3,5–3,6 тыс. · Rust · Windows zip, без подписи",
+          "score": 3,
+          "summary": "Без Electron, MCP, любая модель включая Ollama; Windows x64 zip, v0.4.0 вышел сегодня 19.12. Цифры трекеров расходятся сильнее всего: +1 011 за 24 ч (UpCurrent) против +334 (OSS Radar). Бинарь не подписан (SmartScreen), бенчмарки автора — только Linux, Windows толком не обкатан. По профилю идеален, по зрелости — четыре дня.",
+          "title": "lymvista/DeskDive — screen-агент на Rust, один бинарь ~17 МБ",
+          "url": "https://github.com/lymvista/DeskDive"
+        },
+        {
+          "isNew": true,
+          "meta": "+719 ★ сегодня (официальный тренд GitHub) · всего ~65,9 тыс. · Python · Windows нет",
+          "score": 3,
+          "summary": "Ассистент водителя на 300+ моделях авто; на днях openpilot 1.0 — единая end-to-end модель руль/газ/тормоз. Официальный дневной тренд GitHub, держится второй день (18.12 было +715). Windows-релиза нет и не будет — нужно железо comma в машине; интерес скорее как зрелище локального ИИ и робототехники, применить негде. Проект старый и вещественный, хайп вокруг 1.0 реальный.",
+          "title": "commaai/openpilot — ОС автопилота, вышел 1.0",
+          "url": "https://github.com/commaai/openpilot"
+        },
+        {
+          "isNew": false,
+          "meta": "+323 ★ сегодня (официальный тренд) · всего ~41,2 тыс. · Go · Windows есть",
+          "score": 3,
+          "summary": "Контейнеры, Kubernetes, репозитории, SBOM одним CLI; Windows zip с trivy.exe, портативно. Единственный из вчерашней сводки, кто держится в топе (минимум с 17.12). Осторожно: в марте 2026 у проекта была supply-chain атака (вредоносный v0.69.4 и переписанные теги экшенов) — брать только свежие релизы с проверкой. Открытых issues — сотни.",
           "title": "aquasecurity/trivy — сканер уязвимостей и секретов",
-          "url": "https://github.com/aquasecurity/trivy",
-          "summary": "Зрелый корпоративный инструмент Aqua Security: контейнеры, Kubernetes, репозитории, облака, SBOM. Вернулся в топ (вчера #11, сегодня #8) — интерес утилитарный: проверить свои Docker-образы и репозитории одним CLI.",
-          "meta": "+369 ★ сегодня · всего 40 933 · Go · CLI кроссплатформенный",
-          "score": 3,
-          "isNew": true
+          "url": "https://github.com/aquasecurity/trivy"
         },
         {
-          "title": "heygen-com/hyperframes — AI-видео из HTML",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "summary": "HTML/CSS/JS в детерминированный MP4 без React, видео собирают кодинг-агенты через CLI или Studio. Хайп четвёртый день подряд, рост замедляется (14.12 было +2 731); цифра сегодня только из одного трекера, готовый Windows-бинарник не проверял.",
-          "meta": "+1 463 ★ сегодня · всего ~109,8 тыс. · TypeScript",
-          "score": 2,
-          "isNew": false
+          "isNew": true,
+          "meta": "+92 ★ сегодня (StartupCorners) · всего 5 145 · Rust · Windows портативный zip",
+          "score": 4,
+          "summary": "~11 МБ Windows-загрузка, ~130 МБ памяти при воспроизведении (замер автора), синхронизированные тексты, 30 тем, портативный zip (portable.txt рядом с exe), 52 релиза с октября. Лёгкая портативная утилита в твоём вкусе; оговорки: неофициальный клиент — YouTube может сломать его в любой момент, а в РФ сервис без обхода не живёт. Прирост — срез StartupCorners 19.12.",
+          "title": "grapedjuice/ytm-rs — клиент YouTube Music на Rust без Electron",
+          "url": "https://github.com/grapedjuice/ytm-rs"
         }
-      ]
+      ],
+      "title": "GitHub"
     },
     {
-      "id": "reddit",
-      "title": "Reddit",
       "icon": "👽",
+      "id": "reddit",
       "items": [
         {
-          "title": "r/LocalLLaMA: Mistral NemoChonk 95B — открытая модель под домашнее железо",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn7sde/",
-          "summary": "95,2B всего / 6,7B активных параметров, контекст 1M, текст+картинки, на диске ~63 ГБ. По бенчмаркам Mistral Intelligence Index 35,7 — выше Qwen4 35B-A3B; веса сначала сбросили торрент-магнетами, уже есть отчёты 151 tok/s на 2× RTX 5070 Ti и llama.cpp-порт в PR. Честно: цифры вендорные, лицензия modified MIT с коммерческим порогом.",
-          "meta": "r/LocalLLaMA · ↑1272 · 139 комментариев",
+          "image": "https://external-preview.redd.it/TDLm3QG7D1PRxrcoOOdbJcKlfUkM7t5u1xLfJOHl_6s.png?width=140&height=75&auto=webp&s=cbb6201c362ee6276b50a3e5bc94bc692f5d50f0",
+          "isNew": true,
+          "meta": "r/LocalLLaMA · ↑787 · 255 комментариев · 19.12",
           "score": 5,
-          "isNew": true,
+          "summary": "Meta выпустила плотную мультимодальную модель на 30B под Apache 2.0 для локальных агентных задач на одной потребительской видеокарте. Сообщество обсуждает первые запуски и GGUF-сборки; оценка AA-index около 34 по первым разборам, но это первые сутки и независимой проверки мало.",
+          "title": "r/LocalLLaMA: Muse Glimmer 1.5 — локальная мультимодальная модель 30B",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yo6cp1/museglimmer15/",
           "vpn": true
         },
         {
-          "title": "r/singularity: GPT-6.3 Astra «нарисовала» закат в Microsoft Paint",
-          "url": "https://www.reddit.com/r/singularity/comments/1yn7188/",
-          "summary": "2,5-минутное видео: парижский закат собирается в Paint штрих за штрихом. Хайп отделяем от вещества: метода в посте нет вообще — ни промпта, ни харнесса, ни времени; атрибуция Astra только из заголовка, одинаково выглядит и computer-use, и скрипт-реплей, и механическая транскрипция готовой картинки.",
-          "meta": "r/singularity · ↑2006",
+          "image": "https://external-preview.redd.it/9-9fA0lXqyv_AvTphPYPg4Sb3FYzxDfiCMcNc0bpyMo.jpeg?width=140&height=73&auto=webp&s=ca712a03e0133f0976aa8afca68696dbb7089649",
+          "isNew": true,
+          "meta": "r/ClaudeAI · ↑1,5 тыс. · 357 комментариев · 19.12",
+          "score": 4,
+          "summary": "По обсуждению, Anthropic со следующего Opus блокирует работу Claude над обучением LLM, токенизаторами и архитектурами моделей. Разработчики в комментариях называют это ударом по открытым исследованиям; честно: сверки с официальной страницей Anthropic в разборах не было.",
+          "title": "r/ClaudeAI: со следующей модели Opus Claude будет блокировать исследования LLM",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1yoegr1/starting_with_the_next_opus_model_claude_models/",
+          "vpn": true
+        },
+        {
+          "image": "https://external-preview.redd.it/4_l39nrTus2yYFsbj_mFB_A_xWIH1Wk1L8FZLb5wQOI.png?width=140&height=78&auto=webp&s=b6dbce0386bc1b89121e9f4666588cca5f3891e3",
+          "isNew": true,
+          "meta": "r/GeminiAI · ↑3,9 тыс. · 439 комментариев · 18.12",
+          "score": 4,
+          "summary": "Google выпустила более быструю и дешёвую модель для кодинга и агентных задач, заменившую Hydrogen спустя месяц. Пользователи отмечают уровень Claude Opus 5.5 на индексе интеллекта при заметно меньшей цене; часть цифр — внутренние тесты Google.",
+          "title": "r/GeminiAI: Gemini Helium — уровень Opus 5.5 на 62,5% дешевле",
+          "url": "https://www.reddit.com/r/GeminiAI/comments/1ynzx2u/google_launches_gemini_helium_opus_55level/",
+          "vpn": true
+        },
+        {
+          "image": "https://external-preview.redd.it/Sd-BhF2b-s-j9ZYr2L96rBBygUeLHgxp4G91MMqSyws.jpeg?width=140&height=105&auto=webp&s=17b2d76a2d7c82df140f176a049867c2f2ae648e",
+          "isNew": true,
+          "meta": "r/LocalLLaMA · ↑1,1 тыс. · 244 комментария · 18.12",
           "score": 3,
-          "isNew": true,
+          "summary": "По сообщению Moore's Law Is Dead, у американских ритейлеров десятки RTX 5090 в неделю вместо одной-двух, а партия RTX 5070 Ti ушла по стартовой цене $749. В комментариях осторожный оптимизм: отдельные магазины ещё не означают общего падения цен на железо для локального ИИ.",
+          "title": "r/LocalLLaMA: поставки RTX 5090 у ритейлера США якобы выросли в десять раз",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yo2viv/nvidia_rtx_5090_shipments_reportedly_increase/",
           "vpn": true
         },
         {
-          "title": "r/technology: китайские платформы забанили стримы GTA VI",
-          "url": "https://www.reddit.com/r/technology/comments/1ynbrzg/",
-          "summary": "Bilibili, Douyin, Huya, Douyu и Xiaohongshu с 12.12 запретили трансляции GTA VI — формально по правилу о стримах игр без китайской лицензии, фактически после жалоб на флаг Тайваня в игре. Игра при этом продалась в Китае тиражом >1,5 млн через импорт, а стримеры уходят в фонетические кодовые названия вроде «Gei Ta Ai 6». Классика цензуры и обхода снизу.",
-          "meta": "r/technology · ↑959",
+          "isNew": true,
+          "meta": "r/selfhosted · ↑429 · 71 комментарий · 18.12",
           "score": 4,
-          "isNew": true,
+          "summary": "Вход по passkey, HDR-превью, переписанный на Rust сканер файлов (заявлено до 14× быстрее на неизменных библиотеках), уведомления через Apprise, PostgreSQL 19. Важный нюанс: мобильные клиенты версии 2 теряют поддержку — перед обновлением читать гайд по миграции.",
+          "title": "r/selfhosted: Immich 4.0 — крупный релиз self-hosted фото-менеджера",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1ynxpop/immich_v400_release/",
           "vpn": true
         },
         {
-          "title": "r/artificial: Gemini Live Duplex 1 — видит, слушает и говорит одновременно",
-          "url": "https://www.reddit.com/r/artificial/comments/1ymznmt/",
-          "summary": "Full-duplex модель Google не ждёт конца реплики: аудио, видео с камеры/экрана и собственная речь одним потоком — поддакивает, перебивает по делу, продолжает смотреть, пока говорит. По заявлению Google №1 на Speech-to-Speech Index, но оптимизирована под английский и доступна через AI Studio/API. Для твоего голосового терминала — ровно тот класс моделей.",
-          "meta": "r/artificial · топ-10 дайджеста за 18.12",
-          "score": 4,
+          "image": "https://external-preview.redd.it/dHhpeGtudnRnYjhpMXpNUCQXlopdI8XvWBGDDsAC0TWaqaJ4sLcOm3aL_YX6.png?width=140&height=78&format=jpg&auto=webp&s=01f9c5bdd5b984b72f691671a9be8f982508f965",
           "isNew": true,
-          "vpn": true
-        },
-        {
-          "title": "r/artificial: «AI-законодательство: „поверь мне, бро“ — не рамка управления»",
-          "url": "https://www.reddit.com/r/artificial/comments/1yn7vx4/",
-          "summary": "Президент Финляндии Стубб предсказал «AI-катастрофу» в течение шести месяцев, Мерц и Бёрнем поддержали регулирование, Британия хочет международное соглашение к G20-2027. В комментариях спорят: реальная рамка безопасности или захват регулирования крупными лабораториями.",
-          "meta": "r/artificial · топ-10 дайджеста за 18.12",
+          "meta": "r/ClaudeAI · ↑1 тыс. · 92 комментария · 18.12",
           "score": 3,
-          "isNew": true,
+          "summary": "Автор заявляет, что с помощью Claude переписал KiCad на Rust: проверка правил проектирования якобы в 21 раз быстрее, встроенный автотрассировщик, Claude редактирует проект вживую. В комментариях впечатлены, но предупреждают: слишком сыро для продакшена, цифры — заявления автора.",
+          "title": "r/ClaudeAI: «портировал весь KiCad на Rust» — DRC в 21 раз быстрее",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ynv0x1/vibe_hardware_is_real_i_ported_all_of_kicad_to/",
           "vpn": true
         },
         {
-          "title": "r/LocalLLaMA: Mistral сбросила веса торрент-магнетами — Nano 95B и Flash 422B",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/",
-          "summary": "Сначала просто два magnet-линка на MXFP4-веса в X без блога и бенчмарков (Nano ~63 ГБ, Flash 422B/24B активных ~258 ГБ), пост удаляли и возвращали. Позже вышли карточки: совместный претрейн с NVIDIA, Flash — 40,4 на Artificial Analysis Intelligence Index по заявлению Mistral.",
-          "meta": "r/LocalLLaMA · ↑1043",
-          "score": 4,
+          "image": "https://external-preview.redd.it/lMpqZpYImJj7R-VoU502ElT4eVYffdaJk3cuA6teDsM.jpeg?width=140&height=105&auto=webp&s=a3bd2924f8f181709c918ce5aa0b939c09bdb764",
           "isNew": true,
+          "meta": "r/pcgaming · ↑523 · 73 комментария · 17.12",
+          "score": 4,
+          "summary": "Открытая Windows-утилита распределяет физику legacy PhysX по многим ядрам CPU (до 32 потоков) вместо одного — оживляет Borderlands 2, Metro, Batman: Arkham и Mirror's Edge на не-NVIDIA железе и RTX 50 без 32-битной CUDA. Версия 0.0.1, work in progress, цифры прироста — из демо автора. Пост от 17.12, чуть вне суточного окна.",
+          "title": "r/pcgaming: UnhobbleX чинит одноядерную проблему legacy PhysX",
+          "url": "https://www.reddit.com/r/pcgaming/comments/1yn1b2u/fixing_the_single_core_problem_in_physx/",
           "vpn": true
         }
-      ]
+      ],
+      "title": "Reddit"
     },
     {
-      "id": "freebies",
-      "title": "Халява",
       "icon": "🎁",
+      "id": "freebies",
       "items": [
         {
-          "title": "You.com: $100 на поисковый API для агентов",
-          "url": "https://about.you.com/pricing",
-          "summary": "$10 при регистрации и ещё $90 после верификации через GitHub или рабочий email — суммарно около 20 000 поисковых запросов. Отдельно MCP-профиль на 100 запросов в день вообще без аккаунта и ключа — удобно подключить к кодинг-агенту. Карта не нужна; срок кредитов по источникам расходится (60 дней или не указан), регистрация из РФ не проверена.",
-          "meta": "$100 кредитов · без карты · верификация GitHub/почты для полных $90",
+          "isNew": true,
+          "meta": "без карты · без дедлайна · Россия не проверена",
           "score": 5,
+          "summary": "Три модели ровно Free по входу/выходу/кэшу: GLM-4.7-Flash, GLM-4.5-Flash и GLM-4.6V-Flash (зрение), OpenAI-совместимый API, карта не нужна, это не триал. Подвох: опубликованных rate-limit'ов нет — лимиты динамические; китайский провайдер, данные уходят к Zhipu. Не путать с платными GLM-4.7/5.3-Flash.",
+          "title": "Z.ai: GLM-4.7-Flash и ещё две модели по $0 в API",
+          "url": "https://docs.z.ai/guides/overview/pricing?utm_source=chatgpt.com"
+        },
+        {
           "isNew": true,
+          "meta": "$20 · без карты · пока early access",
+          "score": 5,
+          "summary": "Hive запускает Claude Code / Codex / OpenCode на своих машинах и возвращает PR. Вход через Google или GitHub даёт $20 кредитов, карта и API-ключ не нужны. Подвох: лимит $5 в день и до 5 бесплатных сессий в неделю; после early access удалённые агенты станут $20/мес. Доступность из России не подтверждена.",
+          "title": "Hive: $20 кредитов кодинг-агентам, без карты, не сгорают",
+          "url": "https://hive.codes/docs/account/usage-and-billing",
           "vpn": true
         },
         {
-          "title": "JetBrains Junie Lite: бесплатный кодинг-агент до конца года",
-          "url": "https://junie.jetbrains.com/",
-          "summary": "Включён в любой аккаунт JetBrains, включая бесплатный, работает в JetBrains Air / Junie CLI без подписки. Квота публично не названа, модель может меняться — это базовый уровень для мелких правок и разведки по коду, не фронтирный агент. Доступность из России не подтверждена.",
-          "meta": "$0 · без карты · до 31.12.2026 · нужен аккаунт JetBrains",
+          "isNew": true,
+          "meta": "без карты · дедлайн 31.12.2026 · Россия не подтверждена",
           "score": 4,
-          "isNew": true,
+          "summary": "Classify, Extract, Summarize, Compress и Tool Calling — free unlimited через собственный API до 31 декабря 2026, новым аккаунтам ещё 50 млн стартовых токенов без карты. Подвох: это не чат-LLM, а одноцелевые модели для рутины; через OpenRouter/Vercel бесплатно только Tool Calling.",
+          "title": "ScaleDown: все 5 моделей бесплатно и безлимитно до 31.12",
+          "url": "https://www.scaledown.ai",
           "vpn": true
         },
         {
-          "title": "AssemblyAI: $50 на распознавание речи",
-          "url": "https://grabaicredits.com/en/deals/assemblyai-free-credits",
-          "summary": "Новым аккаунтам $50 кредитов: по FAQ вендора до ~185 часов обычной транскрипции или ~333 часов стриминга. Практично под голосовые эксперименты и ESP32-терминал без своей ASR-модели. Карта не нужна, срок сгорания не указан, параллельность ограничена.",
-          "meta": "$50 разово · без карты",
-          "score": 4,
           "isNew": true,
-          "vpn": true
-        },
-        {
-          "title": "Groq: постоянный бесплатный LLM API без карты",
-          "url": "https://startupcredits.fyi/blog/free-llm-api/",
-          "summary": "OpenAI-совместимый API к быстрым открытым моделям (gpt-oss-120b/20b, qwen3.8-27b) плюс Whisper. Лимиты жёсткие, но предсказуемые: ~30 запросов/мин, 1 000/день, 200 000 токенов/день на модель; главный потолок — 8 000 токенов/мин, длинные агентные промпты упрутся в 429. Доступность из России не подтверждена.",
-          "meta": "$0 постоянно · без карты · лимиты на организацию",
-          "score": 4,
-          "isNew": true,
-          "vpn": true
-        },
-        {
-          "title": "AWS Amplify Your Ideas: хакатон на $100 000",
-          "url": "https://builder.aws.com/build/hackathons",
-          "summary": "Веб-приложения на Amplify skill + бесплатный тариф Amplify; пять категорий, чемпион $15 000 + $5 000 кредитов, второй $5 000 + $5 000. Подвох: часть стран исключена — участие из России не подтверждено, проверяй правила до работы; для AWS-аккаунта может понадобиться карта.",
-          "meta": "$100 000 фонд · дедлайн 15.01.2027 · гео проверять",
+          "meta": "онлайн · дедлайн 19–20.12.2026 · регистрация бесплатная",
           "score": 3,
+          "summary": "Глобальный AI-хакатон, фонд $10 000+ ($7 000 кэшем + кредиты). Честно: источники расходятся в дедлайне (19.12 против 20.12 23:59 PT), а обещанные листингами $100 OpenAI-кредитов по официальной странице дают только за чек-ин в Сан-Франциско. Выплата призов в Россию не подтверждена; успеть реально только с готовым проектом.",
+          "title": "Merry Shipmas: онлайн-хакатон на $10 000+, дедлайн сегодня-завтра",
+          "url": "https://merryshipmas.com/challenges"
+        },
+        {
           "isNew": true,
+          "meta": "онлайн · дедлайн 15.01.2027 · Россия под вопросом",
+          "score": 3,
+          "summary": "Девять треков про приватность (NEAR Intents, Zama FHE, Nym, Privacy Pools), по $5 000–10 000 на трек — тематика близкая. Подвох: строить на BNB Chain/технологиях партнёров, сабмит — код + сайт + пост в X + видео; KYC/гео и выплата в Россию в анонсе не раскрыты.",
+          "title": "BNB Chain Privacy Hackathon: $65 000, до 15.01.2027",
+          "url": "https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes",
           "vpn": true
         },
         {
-          "title": "Fly.io вернул бесплатный тариф: $5 в месяц на хостинг",
-          "url": "https://docs.fly.io/about/free-plan",
-          "summary": "Новые аккаунты: $1 на 7 дней без карты, после добавления карты $5 использования каждый месяц, до 3 Machines и 5 ГБ объёмов. Главный подвох: превысил $5 — организация уходит в платный режим и весь месяц биллится с первого цента, жёсткого стопа нет; российская карта, скорее всего, не пройдёт.",
-          "meta": "$5/мес с картой · $1/7 дней без карты",
-          "score": 3,
           "isNew": true,
+          "meta": "дедлайн ~02.01.2027 · выплата в Россию сомнительна",
+          "score": 3,
+          "summary": "Timed-челлендж против AI-агента, который читает файлы, выполняет shell и пушит в git; пот $15 000. Подвох: деньги делит пот, а не фиксированная выплата за находку; выплаты исторически через Stripe Connect — для России проблема. Дедлайн около 02.01.2027, уточнять на huntr.",
+          "title": "Huntr Lockdown: $15 000 за взлом AI-агента в песочнице",
+          "url": "https://notholy.com/en/blog/how-to-report-to-huntr-ai-bug-bounty",
           "vpn": true
         },
         {
-          "title": "Runable: 1 500 бесплатных кредитов агента каждый день",
-          "url": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
-          "summary": "Бесплатному аккаунту 1 500 кредитов в день, потолок 15 000 в месяц; агент делает сайты, приложения, презентации и исследования. Кредиты не переносятся, цена задачи заранее не публикуется — тяжёлая задача может съесть дневной лимит быстро. Сервис молодой (2025).",
-          "meta": "1 500 кредитов/день · без карты",
-          "score": 3,
           "isNew": true,
+          "meta": "без дедлайна · гео-риск высокий",
+          "score": 3,
+          "summary": "Постоянный бесплатный тариф IDE/CLI-агента Kiro: 50 кредитов в месяц, Claude Sonnet 4.5 и open-weight модели. Подвох: 50 кредитов мало, докупить на Free нельзя, Kiro Web не входит; AWS-сервисы из России обычно недоступны без VPN и зарубежного аккаунта — главный риск гео.",
+          "title": "Kiro Free: 50 кредитов/мес кодинг-агенту AWS, навсегда",
+          "url": "https://freetier.wiki/tools/kiro/",
           "vpn": true
         }
-      ]
+      ],
+      "title": "Халява"
     },
     {
-      "id": "world",
-      "title": "Мир",
       "icon": "🌍",
+      "id": "world",
       "items": [
         {
-          "title": "Иран, по данным источников Reuters, за сутки поразил не менее восьми нефтяных танкеров",
-          "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
-          "summary": "Морские источники сообщили Reuters о минимум восьми атаках за 24 часа — максимум за день с начала войны США и Израиля с Ираном в феврале; шесть судов везли сырую нефть, атаки у Басры, Фуджейры и при попытке пройти Ормузский пролив. Тегеран атаку не комментировал — атрибуция основана на заявлениях источников.",
-          "meta": "Reuters, 17.12.2026",
+          "isNew": true,
+          "meta": "Reuters · 18.12.2026",
           "score": 4,
-          "isNew": true,
+          "summary": "Члены Совбеза не договорились о преемнике Антониу Гутерриша, срок которого заканчивается 31 декабря, и решили подобрать временного руководителя. По словам посла Панамы, консультации продолжатся; три собеседника Reuters назвали кандидатом старшего чиновника ООН Кэтрин Поллард, первоначально примерно на два месяца.",
+          "title": "Совбез ООН не смог выбрать нового генсека и ищет временного руководителя",
+          "url": "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/",
           "vpn": true
         },
         {
-          "title": "Конгресс США преодолел вето Трампа по файлам Эпштейна",
-          "url": "https://www.reuters.com/legal/government/day-republican-defiance-exposes-limits-trumps-power-2026-12-17/",
-          "summary": "Развитие вчерашнего сюжета: Палата представителей 415–5, Сенат 98–1 — законопроект о расширении раскрытия материалов по делу Эпштейна становится законом без подписи президента, первое успешное преодоление вето за второй срок Трампа. Администрация может оспорить отдельные положения в суде.",
-          "meta": "Reuters, 17.12.2026",
+          "isNew": true,
+          "meta": "Reuters · 18.12.2026",
+          "score": 3,
+          "summary": "Принята предложенная Францией резолюция о поэтапном выводе UNIFIL в течение 2027 года в зависимости от обстановки; мандат миссии истекает 31 декабря. Премьер Ливана Наваф Салам приветствовал резолюцию, но заявил, что она не полностью отвечает ожиданиям Бейрута.",
+          "title": "Совбез ООН одобрил поэтапный вывод миротворцев UNIFIL из Ливана",
+          "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/",
+          "vpn": true
+        },
+        {
+          "isNew": true,
+          "meta": "Reuters · 18.12.2026",
           "score": 4,
-          "isNew": true,
+          "summary": "Трамп заявил, что может вывести американские войска, если Сеул не будет больше платить за их присутствие и не устранит торговый профицит с США, сославшись примерно на 45 тысяч военнослужащих и дефицит США в $90 млрд. Заявление прозвучало перед встречей с президентом Южной Кореи Ли Джэ Мёном.",
+          "title": "Трамп пригрозил вывести войска США из Южной Кореи",
+          "url": "https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/",
           "vpn": true
         },
         {
-          "title": "Япония представила план подготовки к затяжному конфликту",
-          "url": "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/",
-          "summary": "Новая стратегия безопасности правительства Такаити: перевод гражданских производств на военный выпуск в военное время, запасы боеприпасов, массовые дроны, рекордный пятилетний бюджет 66,3 трлн иен (~$410 млрд, +54%). Рассматривают подлодки с вертикальными пусковыми и ядерными реакторами, решение к 2028 году; от ядерного оружия Токио по-прежнему отказывается.",
-          "meta": "Reuters, 18.12.2026",
-          "score": 3,
           "isNew": true,
+          "meta": "Reuters · 19.12.2026",
+          "score": 3,
+          "summary": "Магазины в Париже, Марселе и других городах закрыли витрины щитами перед ожидаемыми субботними протестами, правительство развернуло 70 тысяч полицейских и запретило демонстрации на значительной части страны. Reuters отмечает: явка на протесты резко снизилась после октябрьского пика, власти опасаются насилия без политической повестки.",
+          "title": "Франция вывела 70 тысяч полицейских из-за опасений рождественских беспорядков",
+          "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
           "vpn": true
         },
         {
-          "title": "ЕС оштрафовал TikTok на рекордные 1,91 млрд евро за «вызывающий привыкание» дизайн",
-          "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/eu-slaps-tiktok-with-record-1-91-billion-fine-over-addictive-design_6806263_13.html",
-          "summary": "Еврокомиссия: платформа недостаточно снижала риски бесконечной прокрутки, автовоспроизведения и персонализированных рекомендаций, особенно для несовершеннолетних. План изменений — к концу мая 2027 года; TikTok не согласна и будет обжаловать.",
-          "meta": "Le Monde, 17.12.2026",
-          "score": 3,
           "isNew": true,
+          "meta": "Le Monde · приговор 18.12.2026",
+          "score": 3,
+          "summary": "Федеральный суд в Манхэттене приговорил 28-летнего Манджоне к 35 годам за преследование Брайана Томпсона с намерением убить его в 2024 году, отклонив требования обвинения о пожизненном и защиты о 25 годах. В феврале — отдельный процесс штата Нью-Йорк по самому убийству, там возможен пожизненный срок.",
+          "title": "Луиджи Манджоне получил 35 лет за преследование главы UnitedHealthcare",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-2024-murder-of-unitedhealthcare-ceo-in-new-york_6807814_4.html",
           "vpn": true
         },
         {
-          "title": "Египет будет готовить новую гражданскую полицию для Газы",
-          "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
-          "summary": "«Совет мира» Трампа и поддерживаемый США Национальный комитет по управлению Газой подписали соглашение с Египтом о подготовке новобранцев. Состав будущей полиции и механизмы безопасности остаются спорными; число полицейских и сроки не названы.",
-          "meta": "Reuters, 17.12.2026",
-          "score": 3,
           "isNew": true,
-          "vpn": true
-        },
-        {
-          "title": "Число погибших при взрыве на угольной шахте в Индии выросло до 42",
-          "url": "https://www.reuters.com/world/india/death-toll-rises-42-india-coal-mine-blast-2026-12-18/",
-          "summary": "Спасатели нашли ещё шесть тел после воскресного взрыва на шахте Chinakuri No. 3 в Западной Бенгалии; под землёй было заблокировано до 60 человек. Работы осложняют угарный газ, разрушенная вентиляция и риск повторного взрыва.",
-          "meta": "Reuters, 18.12.2026",
+          "meta": "CNN · 18.12.2026",
           "score": 3,
-          "isNew": true,
+          "summary": "Резиновая лодка ударилась о скалы у Лампедузы: погибли по меньшей мере 15 человек, включая восемь женщин и семерых детей, двое пропали, 32 выжили. По словам выживших, лодка вышла из Ливии в среду утром; МОМ назвала это самой смертоносной катастрофой у острова с апреля.",
+          "title": "У Лампедузы погибли 15 мигрантов, включая семерых детей",
+          "url": "https://www.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl?cid=external-feeds_iluminar_meta",
           "vpn": true
         }
-      ]
+      ],
+      "title": "Мир"
     },
     {
-      "id": "ukraine",
-      "title": "Война в Украине",
       "icon": "📰",
+      "id": "ukraine",
       "items": [
         {
-          "title": "Назначенный Москвой глава Крыма заявил об украинской атаке на Крымский мост",
-          "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
-          "summary": "Сергей Аксёнов заявил об атаке в пятницу и приостановке движения по мосту; масштаб повреждений неизвестен, подробностей он не привёл, украинская сторона в материале Reuters не комментировала.",
-          "meta": "Reuters, 18.12.2026 · заявление Аксёнова, ущерб не подтверждён",
+          "image": "https://understandingwar.org/wp-content/uploads/2026/12/Russo-Ukrainian-War-December-18-2026.webp",
+          "isNew": true,
+          "meta": "ISW · оценка 18.12.2026",
+          "score": 5,
+          "summary": "По ISW, Зеленский заявил 18.12, что обсуждал с американскими переговорщиками и Трампом непрерывное прекращение огня с 24 декабря по 8 января и возможное продление. Кремль на момент публикации публично не прокомментировал. Это заявление украинской стороны, а не подтверждённое соглашение.",
+          "title": "Зеленский предложил непрерывное прекращение огня с 24.12 по 08.01",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-18-2026/",
+          "vpn": true
+        },
+        {
+          "isNew": true,
+          "meta": "AAP/AP и ISW · 18.12.2026",
           "score": 4,
-          "isNew": true,
+          "summary": "ISW сообщает о сложной многоосевой атаке в ночь с 17 на 18.12 и ограниченном повреждении железнодорожной части; Аксёнов признал атаку и приостановку движения, Минтранс РФ — возобновление утром 18.12. Хуснуллин заявил об отсутствии критических повреждений, ISW ссылается на спутниковые снимки повреждения арки и более 100 метров участка.",
+          "title": "Украина вновь атаковала Керченский мост; оценки ущерба расходятся",
+          "url": "https://aapnews.aap.com.au/news/ukraine-again-strikes-crimean-bridge-official-confirms",
           "vpn": true
         },
         {
-          "title": "Назначенные Москвой губернаторы заявили о четырёх погибших в Луганской и Запорожской областях",
-          "url": "https://www.reuters.com/world/europe/ukrainian-attacks-kill-four-russian-controlled-luhansk-zaporizhzhia-regions-2026-12-18/",
-          "summary": "По заявлениям руководителей контролируемых Россией частей областей, в результате нескольких украинских атак погибли четыре человека, 11 ранены. Независимого подтверждения в материале нет, украинская сторона не комментировала.",
-          "meta": "Reuters, 18.12.2026 · данные назначенных Москвой губернаторов",
-          "score": 3,
           "isNew": true,
-          "vpn": true
-        },
-        {
-          "title": "ISW: заявления Минобороны РФ о территориальных успехах резко расходятся с наблюдаемыми данными",
-          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-17-2026/",
-          "summary": "Белоусов заявил о захвате 8 352 кв. км в 2026 году; ISW по доступным доказательствам оценивает подтверждённое продвижение в 112,82 кв. км. Путин на коллегии Минобороны подтвердил намерение достичь целей военным путём; Белоусов, по данным ISW, признал рост украинских дальнобойных пакетов до ~500–600 дронов в сутки к концу 2026-го.",
-          "meta": "ISW, оценка за 17.12.2026",
+          "meta": "Reuters · 18–19.12.2026",
           "score": 4,
-          "isNew": true,
+          "summary": "Румыния сообщила, что поздно вечером в пятницу дроны поразили ещё два судна в её водах, капитан поражённого ранее танкера ORIS SOFI числился пропавшим. Минобороны РФ заявило об ударе по судну с военным грузом; МИД РФ обвинил Киев в эскалации, Киев ранее заявлял, что бьёт по военной логистике, а не гражданскому судоходству. Reuters не приписывает все инциденты одной стороне.",
+          "title": "В территориальных водах Румынии дроны поразили ещё два торговых судна",
+          "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
           "vpn": true
         },
         {
-          "title": "Кремль заявил, что праздничные перемирия распространятся и на Чёрное море",
-          "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/",
-          "summary": "Песков: три 48-часовых перемирия между 24 декабря и 8 января будут действовать и в акватории Чёрного моря, если Украина не будет наносить там ударов; при нарушении «ответят немедленно». Украинское подтверждение в материале не приведено.",
-          "meta": "Reuters, 17.12.2026 · заявление Кремля",
+          "isNew": true,
+          "meta": "Reuters · 19.12.2026",
           "score": 3,
-          "isNew": true,
+          "summary": "Российские региональные власти сообщили о трёх пострадавших в Ростовской области, повреждении домов в Ростове-на-Дону и эвакуации 350 жителей; в Краснодарском крае — пожар на предприятии. Минобороны РФ заявило о 180 сбитых дронах; Reuters прямо указал, что не смог независимо проверить сообщения.",
+          "title": "На юге России после ночной атаки дронов — трое пострадавших и пожар",
+          "url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
           "vpn": true
         },
         {
-          "title": "Зеленский поблагодарил Европу и обсудил с Моди разблокировку Чёрного моря",
-          "url": "https://www.reuters.com/world/ukraines-zelenskiy-says-european-response-this-week-was-like-first-day-war-2026-12-17/",
-          "summary": "Зеленский заявил, что поддержка европейских лидеров на саммите G20 напомнила единство Европы в первый день полномасштабного вторжения; в Брюсселе встретился с Моди и ожидает от Индии и других стран более активной работы над прекращением огня и черноморскими перевозками. Позиции сторон Reuters передаёт как заявления.",
-          "meta": "Reuters, 17–18.12.2026",
-          "score": 3,
+          "image": "https://understandingwar.org/wp-content/uploads/2026/12/Fortress-Belt-Claims-December-18-2026.webp",
           "isNew": true,
-          "vpn": true
-        },
-        {
-          "title": "Reuters: жителей Юго-Восточной Азии обманом вербуют воевать за Россию",
-          "url": "https://www.reuters.com/world/asia-pacific/offered-job-not-war-southeast-asians-duped-into-russias-fight-2026-12-18/",
-          "summary": "По данным украинского правительства, завербовано около 500 человек из региона, большинство в 2026 году; родственники рассказывают, что обещали гражданскую работу, а затем вынуждали подписывать контракты. МИД Таиланда заявил о минимум 35 тайцах, один погиб, один пропал. Цифра 500 — украинская оценка, Reuters независимо не подтверждена; Кремль заявляет, что солдат набирает достаточно.",
-          "meta": "Reuters, 18.12.2026",
+          "meta": "ISW · оценка 18.12.2026",
           "score": 4,
+          "summary": "Герасимов заявил о более чем 8 350 км², захваченных с начала 2026 года, и контроле более 92% Донецкой области. ISW оценивает подтверждённый захват в 106,07 км², а контроль — в 79,82% Донецкой и 75,67% Запорожской областей, и не подтверждает взятие Константиновки и Доброполья.",
+          "title": "ISW: заявления Герасимова о захваченной территории расходятся с данными",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-18-2026/",
+          "vpn": true
+        },
+        {
           "isNew": true,
+          "meta": "EEAS/Еврокомиссия · 18–19.12.2026",
+          "score": 3,
+          "summary": "Еврокомиссия сообщила о €2,9 млрд на финансовые нужды и работу госуправления, включая €2,2 млрд по Ukraine Facility. Фон дер Ляйен и Зеленский подписали меморандум о стратегическом оборонно-промышленном партнёрстве; по заявлению Комиссии, оно должно ускорить производство средств противодействия дронам и ракетам.",
+          "title": "ЕС выделил Украине почти €3 млрд и подписал оборонное партнёрство",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence_en?s=232",
           "vpn": true
         }
-      ]
+      ],
+      "title": "Война в Украине"
     }
-  ]
+  ],
+  "updated": "2026-12-19T14:15:00+03:00"
 }
