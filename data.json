@@ -107,12 +107,12 @@
           "url": "https://github.com/NVIDIA/garak"
         },
         {
-          "isNew": false,
-          "meta": "+442 ★ за день · 23 539 ★ всего · Rust · Windows есть · второй день",
-          "score": 4,
-          "summary": "Харнесс кодинг-агента для мультиагентной работы, акцент на скорость. Windows x86_64/ARM64 релизы есть, но неподписанные; свежий баг — в Windows-сборке отсутствует api-bridge (issue #2779 от 21.12). Второй день в топе.",
-          "title": "1jehuang/jcode — быстрый Rust-харнесс кодинг-агента",
-          "url": "https://github.com/1jehuang/jcode"
+          "title": "Ray-lea/Argus — диспетчер задач Windows на Rust, портативная версия",
+          "url": "https://github.com/Ray-lea/Argus",
+          "summary": "Замена диспетчера задач Windows 10/11: процессы, производительность, службы, автозагрузка, сетевые соединения и история загрузки с «перемоткой» к моменту тормозов, кто держит файл или порт. Есть установщик и портативный exe, релизы пока без Authenticode-подписи — сверяй SHA-256. Держится в тренде несколько дней, рост быстрый, проект молодой (октябрь 2026).",
+          "meta": "+1 877 ★ за день по одному трекеру (другой дал +701 за часть дня) · ~32 тыс. ★ всего · Rust/GPUI · только Windows, портативная версия есть",
+          "score": 5,
+          "isNew": false
         }
       ],
       "title": "GitHub"
@@ -160,15 +160,6 @@
         },
         {
           "isNew": true,
-          "meta": "r/GeminiAI · 556 upvotes · 96 комментариев",
-          "score": 3,
-          "summary": "Мобильное приложение Antigravity появилось на Android/iPhone, но недоступно в Европе и UK, у части пользователей — и на их устройствах. Геоблок — главная тема треда.",
-          "title": "Google Antigravity вышел на Android и iPhone — но не в Европе",
-          "url": "https://www.reddit.com/r/GeminiAI/comments/1yqf3l2/google_releases_antigravity_app_on_android_and/",
-          "vpn": true
-        },
-        {
-          "isNew": true,
           "meta": "r/LocalLLaMA · рейтинг в источниках не указан",
           "score": 4,
           "summary": "Mistral 5 Flash почти догоняет Fable 5 на Agent Arena и обходит Kimi K3.1 и DeepSeek V4.1 Flash — претендент на топ open-weight агентной модели. Комментарии празднуют «камбэк Mistral».",
@@ -207,15 +198,6 @@
           "summary": "Serverless CPU/GPU для Python: $30 кредитов каждый месяц, до 10 одновременных GPU, 1 TiB исходящего трафика. Источники расходятся, нужна ли карта для GPU; доступ из России не подтверждён. Кредиты только на compute и не переносятся.",
           "title": "Modal Starter — $30/мес. бесплатного compute",
           "url": "https://modal.com/pricing",
-          "vpn": true
-        },
-        {
-          "isNew": true,
-          "meta": "50 кредитов/мес. · без карты · гео проверять в FAQ",
-          "score": 3,
-          "summary": "Постоянный бесплатный тариф IDE/CLI: 50 кредитов ежемесячно, Claude Sonnet 4.5, Haiku 4.5 и open-weight модели, карта для Free не нужна. Честно: 50 кредитов мало для серьёзной агентной работы, доступ из России не подтверждён.",
-          "title": "Kiro Free (AWS) — 50 кредитов/мес. на кодинг-агента",
-          "url": "https://kiro.dev/faq/",
           "vpn": true
         },
         {
@@ -376,5 +358,5 @@
       "title": "Война в Украине"
     }
   ],
-  "updated": "2026-12-22T14:05:00+03:00"
+  "updated": "2026-12-22T15:55:00+03:00"
 }
