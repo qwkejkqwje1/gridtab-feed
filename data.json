@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "preview": [
     {
       "icon": "🐙",
-      "note": "Выбор дня: реальная программа с Windows, перехватывает HAR и генерирует клиент на 10 языках.",
+      "note": "Выбор дня: Windows+Rust, история ресурсов до 30 дней и «кто держит файл/порт»; подписи пока нет.",
       "section": "GitHub",
-      "title": "kalil0321/reverse-api-engineer — из трафика сайта в готовый API-клиент",
-      "url": "https://github.com/kalil0321/reverse-api-engineer"
+      "title": "Ray-lea/Argus — диспетчер задач Windows на Rust, +1 934 ★ за день",
+      "url": "https://github.com/Ray-lea/Argus"
     },
     {
       "icon": "🐙",
-      "note": "Computer-use агент NVIDIA; цифры источников расходятся, Windows-продукта нет.",
+      "note": "Computer-use агент на изолированной машине; третий день в топе, но v0.0.1 и Windows только через WSL2+Docker.",
       "section": "GitHub",
-      "title": "NVIDIA/NOCA — главный всплеск дня, +~3 000 звёзд",
+      "title": "NVIDIA/NOCA — №1 дня, +2 518 ★",
       "url": "https://github.com/NVIDIA/NOCA"
     },
     {
       "icon": "👽",
-      "note": "День Reddit почти целиком про 5.6: бенчмарки, цензура, уход на локальные модели.",
+      "note": "r/privacy, 1,5K голосов: удар по возрастной верификации и трекингу IP.",
       "section": "Reddit",
-      "title": "Релиз Claude Opus/Sonnet 5.6 и волна претензий к отказам",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqfp1d/introducing_claude_opus_56_and_sonnet_56_our_most/"
+      "title": "Германия: интернет-анонимность как фундаментальное право",
+      "url": "https://www.reddit.com/r/privacy/comments/1yrnvrr/germanys_parliament_has_voted_to_make_internet/"
     },
     {
       "icon": "🎁",
-      "note": "Кредиты на 12 месяцев; подвох — дешёвые тарифы требуют согласия на обучение на твоём аудио.",
+      "note": "До ~185 часов записанного аудио по FAQ вендора; регистрация из России не подтверждена.",
       "section": "Халява",
-      "title": "Speechmatics — $100 на распознавание речи без карты",
-      "url": "https://www.speechmatics.com/pricing"
+      "title": "AssemblyAI — $50 на распознавание речи без карты",
+      "url": "https://www.assemblyai.com"
     },
     {
       "icon": "🌍",
-      "note": "В повестке Иран, Газа и военная помощь США на $3,8 млрд в год.",
+      "note": "Reuters со ссылкой на источники: ответ на чип-билль США, решение ещё не подтверждено.",
       "section": "Мир",
-      "title": "Трамп впервые встретится с новым премьером Израиля Айзенкотом",
-      "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+      "title": "Китай взвешивает широкие ограничения экспорта редкоземельных металлов",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
     },
     {
       "icon": "📰",
-      "note": "Reuters: напряжение с Зеленским обострилось из-за будущих выборов; доверие к Залужному ~70%.",
+      "note": "Reuters; время начала перемирия у Reuters и BBC расходится — в карточке отмечено честно.",
       "section": "Война в Украине",
-      "title": "Залужный ушёл с поста посла в Лондоне",
-      "url": "https://www.reuters.com/world/europe/ukraines-zelenskiy-could-face-new-challenge-rival-zaluzhnyi-2026-12-21/"
+      "title": "Массированный удар за часы до рождественского перемирия, не менее 14 погибших",
+      "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
     }
   ],
   "sections": [
@@ -51,68 +51,68 @@
       "items": [
         {
           "badge": "Выбор дня",
-          "isNew": true,
-          "meta": "6 887 ★ всего · Python · Windows 64-bit · новый в топе",
+          "isNew": false,
+          "meta": "+1 934 ★ за день · ~33,5 тыс. ★ всего · Rust/GPUI · только Windows, портативная версия · держится несколько дней",
           "score": 5,
-          "summary": "Перехватывает трафик сайта (HAR) и генерирует типизированный API-клиент на 10 языках. Тебе близко по сети и реверсу чужих API; Windows 64-bit поддерживается (pip/uv), 32 релиза — не однодневка. Цифру прироста за день источники не отдали, в дневной тренд вошёл сегодня.",
-          "title": "kalil0321/reverse-api-engineer — из трафика сайта в API-клиент",
-          "url": "https://github.com/kalil0321/reverse-api-engineer"
+          "summary": "Выбор дня. Только Windows 10 22H2+/11, x64+ARM64: процессы, CPU/RAM/диск/сеть/GPU, история до 30 дней, кто держит файл или порт, службы и автозагрузка, есть портативная версия. Держится в топе всю неделю (+11 708 за неделю), это не однодневка. Честно: v0.9.2 от 21.12, 199 открытых issues, подписи Authenticode нет — сверяй SHA-256. В официальном дневном топ-25 GitHub его сегодня нет, цифра — из расширенного рейтинга GitDiscover, официальный порядок ≠ прирост.",
+          "title": "Ray-lea/Argus — диспетчер задач Windows на Rust",
+          "url": "https://github.com/Ray-lea/Argus"
         },
         {
-          "isNew": true,
-          "meta": "+~3 000 ★ за день (источники расходятся) · 7 034 ★ всего · Python/Go · новый в топе",
+          "isNew": false,
+          "meta": "+2 518 ★ за день · ~9,9 тыс. ★ всего · Python/Go · третий день в топе",
           "score": 4,
-          "summary": "Агент и CLI, выполняющие задачи на изолированных машинах/VM в песочнице OpenShell. Рост аномальный: с ~4,4 тыс. вчера до 7 034; прирост источники дают разный (+3 282 и +2 941 — разные моменты среза). Исследовательский инструмент NVIDIA, готового Windows-продукта нет, бенчмарки — заявления самой NVIDIA.",
-          "title": "NVIDIA/NOCA — computer-use агент, главный всплеск дня",
+          "summary": "Агент и CLI, выполняющие задачи на изолированных машинах с записью всех действий. Третий день в топе, прирост совпал у трекеров (+2 518), расходятся только итоги из-за возраста снапшотов (8 694–9 919). Экспериментальный: первый релиз v0.0.1 от 16.12, нужен API-ключ модели, оператор под Windows — только через WSL2+Docker, готового Windows-продукта нет.",
+          "title": "NVIDIA/NOCA — computer-use агент, №1 дня",
           "url": "https://github.com/NVIDIA/NOCA"
         },
         {
           "isNew": false,
-          "meta": "+1 839 ★ за день · 7 254 ★ всего · Python · второй день в топе",
-          "score": 3,
-          "summary": "GNM Head и превью GNM Body без pose correctives, веса на Hugging Face/Kaggle. Второй день в топе, +3 991 за два дня — хайп вокруг релиза Body. Исследовательский Python-стек, не приложение под Windows.",
+          "meta": "+2 312 ★ за день · ~8,6 тыс. ★ всего · Python · третий день в топе",
+          "score": 2,
+          "summary": "GNM Head и стек предсказания 3D-геометрии головы по фото, NumPy/JAX/PyTorch/TensorFlow. №2 дня и третий день в топе. Исследовательский релиз Google, прикладной пользы для твоего стека мало — включён для полноты картины дня.",
           "title": "google/GNM — параметрические 3D-модели человека",
           "url": "https://github.com/google/GNM"
         },
         {
-          "isNew": false,
-          "meta": "+1 640 ★ за день · 133 592 ★ всего · Python · Windows x64 (бета) · второй день",
-          "score": 4,
-          "summary": "Клонирование голоса, дубляж и транскрипция локально, заявлено 646 языков (цифра автора). Windows x64 инсталлятор есть, но неподписанный (SmartScreen) и это активная бета, ~19 открытых issues. Второй день в топе, к дню из живого списка выпал.",
-          "title": "debpalash/VoiceStudio — локальная альтернатива ElevenLabs",
-          "url": "https://github.com/debpalash/VoiceStudio"
+          "isNew": true,
+          "meta": "+1 367 ★ за день · ~109,7 тыс. ★ всего · Rust · ESP32-S3 · новый в подборке",
+          "score": 3,
+          "summary": "По CSI-сигналу Wi-Fi с ESP32-S3 определяет присутствие, дыхание и пульс, Docker и Home Assistant/MQTT. Тебе близко по ESP32, но хайп с оговорками: ~446 открытых issues/PR, точность позы на живом железе ~3% PCK@20 при цели 35%, рекламные 82% — с датасета, не с ESP32; нужны 3–6 плат, релизы бета. В официальном топ-25 сегодня отсутствует, цифра из расширенного рейтинга.",
+          "title": "ruvnet/RuView — Wi-Fi-сенсинг на ESP32-S3 без камер",
+          "url": "https://github.com/ruvnet/RuView"
         },
         {
           "isNew": false,
-          "meta": "+1 134 ★ за день · 4 376 ★ всего · TypeScript · Windows нет · второй день",
+          "meta": "+1 089 ★ за день · ~5,4 тыс. ★ всего · TypeScript · Windows нет · третий день",
           "score": 3,
-          "summary": "AI-сканер кода и пентест веб-приложений локально, v2.1.1. Честно: Windows-релиза нет, только macOS/Linux, Windows отложен до подписи издателя, WSL2 неофициально и с проблемами. 25 открытых issues, второй день в топе.",
+          "summary": "AI-сканер кода и пентест своих веб-приложений в Docker-песочнице, находки с PoC, v2.1.1. Третий день в топе. Честно: Windows-релиза нет, только macOS/Linux, Windows ждёт подпись издателя; нужен AI-провайдер.",
           "title": "openhackai/OpenHack — локальный AI-пентест веб-приложений",
           "url": "https://github.com/openhackai/OpenHack"
         },
         {
           "isNew": false,
-          "meta": "+793 ★ за день · 12 779 ★ всего · Rust · Windows x64 beta · второй день",
-          "score": 4,
-          "summary": "Запись и разбор встреч без бота, локально, SQLite, свой ключ модели (BYOK). Rust/GPUI, Windows x64 есть, но официально beta. GitHub Issues у проекта отключены — счётчика багов нет, сырость оценить сложнее. Второй день в топе.",
-          "title": "fastrepl/anarlog — local-first AI-блокнот встреч на Rust",
-          "url": "https://github.com/fastrepl/anarlog"
-        },
-        {
-          "isNew": false,
-          "meta": "+678 ★ за день · 12 103 ★ всего · Python CLI · второй день",
+          "meta": "+1 025 ★ за день · ~12,6 тыс. ★ всего · Python CLI · Windows да · третий день",
           "score": 3,
-          "summary": "CLI для проверки LLM на prompt injection, утечки и прочие атаки; «190+ probes» — цифра мейнтейнеров. Кроссплатформенный Python CLI, Windows-бинарника нет. Второй день в топе, зрелый проект v0.18.0.",
+          "summary": "CLI для проверки LLM на prompt injection, утечки и прочие атаки; ставится pip-ом и работает на Windows. Третий день в топе, зрелый проект. Цифры покрытия атак — заявления мейнтейнеров.",
           "title": "NVIDIA/garak — сканер уязвимостей LLM",
           "url": "https://github.com/NVIDIA/garak"
         },
         {
-          "title": "Ray-lea/Argus — диспетчер задач Windows на Rust, портативная версия",
-          "url": "https://github.com/Ray-lea/Argus",
-          "summary": "Замена диспетчера задач Windows 10/11: процессы, производительность, службы, автозагрузка, сетевые соединения и история загрузки с «перемоткой» к моменту тормозов, кто держит файл или порт. Есть установщик и портативный exe, релизы пока без Authenticode-подписи — сверяй SHA-256. Держится в тренде несколько дней, рост быстрый, проект молодой (октябрь 2026).",
-          "meta": "+1 877 ★ за день по одному трекеру (другой дал +701 за часть дня) · ~32 тыс. ★ всего · Rust/GPUI · только Windows, портативная версия есть",
-          "score": 5,
-          "isNew": false
+          "isNew": false,
+          "meta": "+802 ★ за день · ~13,5 тыс. ★ всего · Rust · Windows x64 beta · третий день",
+          "score": 4,
+          "summary": "Запись и разбор встреч без бота в звонке: локальная SQLite, свой ключ модели, Whisper на устройстве. Rust/GPUI, Windows x64 есть, но официально beta; живой транскрипт — только Apple Silicon, на Windows пакетный Whisper и нужен AVX2. Третий день в топе.",
+          "title": "fastrepl/anarlog — local-first AI-блокнот встреч на Rust",
+          "url": "https://github.com/fastrepl/anarlog"
+        },
+        {
+          "isNew": true,
+          "meta": "+322 ★ за день · ~38,6 тыс. ★ всего · C#/Avalonia · Windows, portable · новое",
+          "score": 4,
+          "summary": "Drag-and-drop конвертер файлов полностью офлайн, без загрузки в облако: Windows 10/11 x64/ARM64, portable zip и winget, C#/Avalonia. Подвохи: 161 открытый issue, часть форматов требует докачки движков (FFmpeg/LibreOffice/Pandoc). Новое имя в подборке, прирост ниже топа, но по пользе тебе ближе половины хайпа.",
+          "title": "KnifeLemon/Filee — офлайн-конвертер 270+ форматов для Windows",
+          "url": "https://github.com/KnifeLemon/Filee"
         }
       ],
       "title": "GitHub"
@@ -122,58 +122,83 @@
       "id": "reddit",
       "items": [
         {
+          "image": "https://external-preview.redd.it/hZYRupjYhSPbqkyMQowaQyRJkhLPAxU0gLcU-53LQkA.jpeg?width=140&height=78&auto=webp&s=0a91a93f2d484728b91b9d768993f46e0b6b5482",
           "isNew": true,
-          "meta": "r/Anthropic · 4 857 upvotes · 384 комментария",
-          "score": 4,
-          "summary": "Вычислительный биолог Martin Steinegger заявил об уходе лаборатории с Claude из-за опасений по использованию данных и IP. В комментариях — переход на локальные модели и споры о privacy policy Anthropic. Цифры рейтинга — по агрегаторам дня, reddit.com напрямую не открывался.",
-          "title": "«Anthropic хуже Amazon»: исследователь уводит лабораторию с Claude",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yq9b6j/antrophic_is_worse_then_amazon_stealing_your_data/",
+          "meta": "r/privacy · 1,5K upvotes · 208 комментариев",
+          "score": 5,
+          "summary": "Парламент Германии закрепил интернет-анонимность как фундаментальное право — вопреки призывам к проверке возраста и отслеживанию IP-адресов. Прямо про твою тему: VPN, цензура и возрастная верификация.",
+          "title": "Германия проголосовала за интернет-анонимность как фундаментальное право",
+          "url": "https://www.reddit.com/r/privacy/comments/1yrnvrr/germanys_parliament_has_voted_to_make_internet/",
           "vpn": true
         },
         {
+          "image": "https://external-preview.redd.it/wSlt0xvSIP6m_w-GFa-GyGZNAkKVFNIe8fNV87Fqpjk.jpeg?width=140&height=93&auto=webp&s=f9c57f0f22fbc8beed0928d97f1ab2b0330931d9",
           "isNew": true,
-          "meta": "r/Anthropic · 4 126 upvotes · 154 комментария",
+          "meta": "r/technology · 15K upvotes · 310 комментариев",
+          "score": 4,
+          "summary": "В Техасе полицию обвиняют в поиске по сети из 96 486 камер Flock, связанном с «Antifa». История про то, как инфраструктура «безопасности» превращается в инструмент массового наблюдения и злоупотреблений доступом.",
+          "title": "Полицию обвиняют в поиске по 96 486 камерам Flock по запросу «Antifa»",
+          "url": "https://www.reddit.com/r/technology/comments/1yr2x8o/police_accused_of_searching_96486_flock_cameras/",
+          "vpn": true
+        },
+        {
+          "image": "https://external-preview.redd.it/N7rhYb4RYktzsMGqU-gt4WcAScEGiWZHvgVMO9Tkt2I.jpeg?width=140&height=78&auto=webp&s=0ebdbb20a6ddc595927dc5ab78fe258432dc5135",
+          "isNew": true,
+          "meta": "r/technology · 577 upvotes · 284 комментария",
+          "score": 4,
+          "summary": "С января пользователям Edge в Windows 11 предложат добровольно синхронизировать пароли и историю браузера с Copilot. В треде в основном про приватность и навязчивость Copilot; платёжные данные, по источникам, исключены, но проверить настройку стоит уже сейчас.",
+          "title": "Microsoft предложит синхронизировать пароли и историю Edge в Copilot",
+          "url": "https://www.reddit.com/r/technology/comments/1yr3t75/microsoft_will_ask_you_to_voluntarily_sync_your/",
+          "vpn": true
+        },
+        {
+          "image": "https://preview.redd.it/huggingface-introduced-a-local-llm-leaderboard-and-its-v0-df2r3w6qz59i1.png?width=640&crop=smart&auto=webp&s=b40492c960473d5a69970925222272d848c5f31c",
+          "isNew": true,
+          "meta": "r/LocalLLaMA · 2K upvotes · 248 комментариев",
+          "score": 4,
+          "summary": "Отдельный Local LLM Leaderboard, который автор поста считает уже полезнее LMArena именно для локального запуска. Практично для выбора модели под своё железо, а не под облачные бенчмарки.",
+          "title": "Hugging Face запустил лидерборд локальных LLM",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yr9gjd/huggingface_introduced_a_local_llm_leaderboard/",
+          "vpn": true
+        },
+        {
+          "image": "https://preview.redd.it/i-got-qwen4-35b-a3b-q4-running-on-2-phones-at-115-tok-s-v0-xw60isykm79i1.jpeg?width=640&crop=smart&auto=webp&s=821f68639d252eb6bac753b00b212387d738a317",
+          "isNew": true,
+          "meta": "r/LocalLLaMA · 1,3K upvotes · 199 комментариев",
           "score": 3,
-          "summary": "Arthur Mensch цитирует Sam McCandlish из Anthropic о блокировке исследований претренинга в следующем Opus. Комментаторы смеются, часть говорит, что предпочитает локальные модели.",
-          "title": "CEO Mistral ответил Anthropic собственной статьёй",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yq7rfv/mistral_ceo_responds_to_anthropic_with_his_own/",
+          "summary": "Автор запустил 35B-модель в квантовании Q4 сразу на двух телефонах и получил 11,5 токена в секунду. Показательный эксперимент о пределах локального ИИ на мобильном железе; цифры — автора, независимо не проверены.",
+          "title": "Qwen4-35B-A3B (Q4) распределённо на двух телефонах: 11,5 tok/s",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/i_got_qwen435ba3b_q4_running_on_2_phones_at_115/",
           "vpn": true
         },
         {
+          "image": "https://external-preview.redd.it/aiHn8BOK5edI65o62UV1MzsR5M72LS75g1MTEfaFZ_c.jpeg?width=140&height=93&auto=webp&s=07f728b4bf54d8dd6102245c3d720f8106b059e5",
           "isNew": true,
-          "meta": "r/ClaudeCode · 3 923 upvotes · 228 комментариев",
-          "score": 4,
-          "summary": "Чарт бенчмарков Opus/Sonnet 5.6 по коду и бизнес-воркфлоу. Главные претензии треда: нет сравнения с Opus 5.5 и цензура/отказы новой модели.",
-          "title": "Claude Opus 5.6 и Sonnet 5.6: «самые способные и цензурированные»",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqfp1d/introducing_claude_opus_56_and_sonnet_56_our_most/",
-          "vpn": true
-        },
-        {
-          "image": "https://i.redd.it/3txfjn5miv8i1.png",
-          "isNew": true,
-          "meta": "r/LocalLLM · 669 upvotes · 225 комментариев",
-          "score": 4,
-          "summary": "Скриншот бенчмарков: Basalt v0.10.0, Qwen4-35B-A3B-NVFP4, контекст 262K, ~316–385 tok/s при ~232K контексте и менее ~15 GiB VRAM, сетап выложен как local-llm-lab. В комментариях скепсис: на похожем железе у людей ~170 tok/s — цифры автора не проверены.",
-          "title": "Локальный LLM на RTX 5070 Ti: заявлено 316–385 tok/s",
-          "url": "https://www.reddit.com/r/LocalLLM/comments/1yq1v34/finally_decided_to_spend_time_setting_up_a_local/",
-          "vpn": true
-        },
-        {
-          "isNew": true,
-          "meta": "r/LocalLLaMA · рейтинг в источниках не указан",
-          "score": 4,
-          "summary": "Mistral 5 Flash почти догоняет Fable 5 на Agent Arena и обходит Kimi K3.1 и DeepSeek V4.1 Flash — претендент на топ open-weight агентной модели. Комментарии празднуют «камбэк Mistral».",
-          "title": "Mistral 5 Flash вплотную к Claude Fable 5 на Agent Arena",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yqd2p9/mistral_5_flash_dangerously_close_to_fable_5_on/",
-          "vpn": true
-        },
-        {
-          "isNew": true,
-          "meta": "r/LocalLLaMA · 705 upvotes · 77 комментариев",
+          "meta": "r/technology · 16K upvotes · 242 комментария",
           "score": 3,
-          "summary": "Реакция на утверждение, что OpenAI будет продавать доступ к невыпущенным моделям за миллионы, а Anthropic может последовать. Комментаторы называют это маркетингом в пользу богатых; отказы закрытых моделей — аргумент за open weights.",
-          "title": "«Ещё причины, почему open weights победят»",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yqg92t/even_more_reasons_for_open_weights_models_to/",
+          "summary": "Законопроект предлагает запретить ИИ принимать медицинские решения на фоне того, что FDA рассматривает такие одобрения. Самый горячий пост r/technology за сутки — регулирование AI в здравоохранении.",
+          "title": "Двухпартийный билль в США: запретить ИИ принимать медицинские решения",
+          "url": "https://www.reddit.com/r/technology/comments/1yr7wg9/new_bipartisan_bill_would_ban_ai_making_health/",
+          "vpn": true
+        },
+        {
+          "image": "https://preview.redd.it/ipmaze-ip-address-management-for-homelabs-somewhere-between-v0-vss57aivp69i1.jpeg?width=640&crop=smart&auto=webp&s=b143dcde3ba026af54edbfa7c23997f182d01618",
+          "isNew": true,
+          "meta": "r/selfhosted · 665 upvotes · 58 комментариев",
+          "score": 4,
+          "summary": "Лёгкий self-hosted инструмент учёта IP-адресов, позиционируется между тяжёлым NetBox и обычной таблицей. Практично для домашней сети с роутером, VPN-узлами и ESP32-железом.",
+          "title": "IPMaze — учёт IP-адресов для домашней лаборатории",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1yrdpuh/ipmaze_ip_address_management_for_homelabs/",
+          "vpn": true
+        },
+        {
+          "image": "https://external-preview.redd.it/gvhWLR6iMgQuAIlwa7O_33w7pHKKdGUHXlXNRqTJBms.jpeg?width=140&height=78&auto=webp&s=8c2a5ff2cc1d4dba3760e47e1afa60163683990d",
+          "isNew": true,
+          "meta": "r/Futurology · 488 upvotes · 7 комментариев",
+          "score": 3,
+          "summary": "Шесть участников с тяжёлыми травмами спинного мозга с одним имплантом смогли одновременно говорить и двигать рукой, управляя компьютером в обход повреждения. Научная новость про нейроинтерфейсы, выборка маленькая.",
+          "title": "Один мозговой имплант: речь и движение руки одновременно",
+          "url": "https://www.reddit.com/r/Futurology/comments/1yraa28/people_paralysed_by_severe_spinal_cord_injuries/",
           "vpn": true
         }
       ],
@@ -185,53 +210,51 @@
       "items": [
         {
           "isNew": true,
-          "meta": "$100 кредитов · без карты · срок 12 мес.",
+          "meta": "$50 кредитов · без карты · срок не указан",
           "score": 4,
-          "summary": "Новым аккаунтам $100 кредитов на speech-to-text на 12 месяцев, 2 одновременные realtime-сессии, карта не нужна. Подвох: самые низкие тарифы требуют согласия на обучение моделей на твоём аудио. Регистрация из России не проверена.",
-          "title": "Speechmatics — $100 на распознавание речи",
-          "url": "https://www.speechmatics.com/pricing"
+          "summary": "Новым аккаунтам $50 кредитов, карта не нужна; по FAQ вендора это примерно до 185 часов записанного или 333 часов потокового аудио. Подвохи: на бесплатном уровне лимит параллельных стримов ниже (5 новых в минуту против 100 на pay-as-you-go), срок сгорания кредита не указан, регистрация из России не подтверждена.",
+          "title": "AssemblyAI — $50 на распознавание речи без карты",
+          "url": "https://www.assemblyai.com"
         },
         {
           "isNew": true,
-          "meta": "$30/мес. · карта под вопросом · гео не подтверждено",
+          "meta": "$5/мес. · без карты · кредит сгорает",
+          "score": 4,
+          "summary": "С 04.12.2026 Free-план даёт $5 использования каждый месяц без карты и без срока, новым аккаунтам ещё $5 на 30-дневный триал. Хватит на бота или маленький бэкенд: 1 проект, до 3 сервисов по 1 vCPU / 0,5 ГБ RAM. Подвохи: сервисы засыпают без трафика, кастомного домена на Free нет, кредит не переносится.",
+          "title": "Railway — бесплатный план подняли до $5/мес.",
+          "url": "https://freevpslab.com/posts/railway-free-plan-5-dollars/"
+        },
+        {
+          "isNew": true,
+          "meta": "бесплатно · без карты · VPN запрещён правилами",
           "score": 3,
-          "summary": "Serverless CPU/GPU для Python: $30 кредитов каждый месяц, до 10 одновременных GPU, 1 TiB исходящего трафика. Источники расходятся, нужна ли карта для GPU; доступ из России не подтверждён. Кредиты только на compute и не переносятся.",
-          "title": "Modal Starter — $30/мес. бесплатного compute",
-          "url": "https://modal.com/pricing",
-          "vpn": true
+          "summary": "3 ГБ SSD, 512 МБ RAM, SSH и бесплатный поддомен, карта и телефон не нужны, но заявка проходит ручную проверку и регистрация периодически закрывается. Это shared-хостинг на FreeBSD без Docker и root; прокси/VPN/туннели правилами запрещены, аккаунт удаляют после 90 дней без входа — только песочница, не обход блокировок.",
+          "title": "serv00 — бесплатный хостинг с SSH по одному email",
+          "url": "https://freevpslab.com/posts/serv00-free-hosting/"
         },
         {
           "isNew": true,
-          "meta": "бесплатный VPS · без карты · очередь",
+          "meta": "призы $65 000 · дедлайн 15.01.2027 · гео не раскрыто",
           "score": 3,
-          "summary": "0,5 vCPU, 512 МБ RAM + 1 ГБ swap, 5 ГБ NVMe, root/SSH и Docker, публичный IPv6, карта не нужна, серверы в Европе. Подвохи: очередь ожидания, один VPS на домен, обязательная ссылка «Powered by Simafri VPS» на главной сайта, IPv4 не обещан.",
-          "title": "Simafri — бесплатный Linux VPS без срока",
-          "url": "https://www.simafri.com/en/free-vps/"
+          "summary": "Онлайн-хакатон про приватность ончейн, 9 треков, сабмит — код, сайт и видео-питч, до 15 января 2027. Тема тебе близка, но треки крипто-специфичные и требуют чужих SDK; геоограничения и выплата участнику из России в анонсе не раскрыты — проверяй правила до работы.",
+          "title": "BNB Chain Privacy Hackathon — $65 000, дедлайн 15.01.2027",
+          "url": "https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes"
         },
         {
           "isNew": true,
-          "meta": "призы $400–3 000 · дедлайн 29.12.2026",
-          "score": 3,
-          "summary": "Онлайн-хакатон без жёсткой темы, проект на Stellar; призы топ-10 от $400 до $3 000 в XLM, дедлайн 29 декабря 2026. Заявлен worldwide, но победителю нужны ID-проверка и форма W-8BEN — выплату резиденту России уточняй у организаторов заранее.",
-          "title": "Stellar Hacks: Full Orbit — хакатон на $10 000",
-          "url": "https://www.risein.com/programs/stellar-hacks-full-orbit"
-        },
-        {
-          "isNew": true,
-          "meta": "призы $70–1 600 · дедлайн 02.01.2027 · Stripe Connect",
+          "meta": "$5 × 40 мест · дедлайн 06.01.2027 · выплата USDT",
           "score": 2,
-          "summary": "Ручной prompt-injection против песочницы кодинг-агента: три цели, призы $70–$1 600 по лидербордам, дедлайн 2 января 2027. Главный барьер для тебя: выплата через Stripe Connect, нужна поддерживаемая страна и свой банковский счёт. Боты и скрипты запрещены.",
-          "title": "huntr Lockdown — $15 000 за взлом AI-агента промптами",
-          "url": "https://huntr.com/"
+          "summary": "Open-source торговый движок на .NET, пул $1 500 в USDT до 06.01.2027; есть трек run report — $5 × 40 мест за честный отчёт о сборке/бэктесте, один на человека. Собрать на Windows реально, но деньги символические, а выплату через DoraHacks и доступность для России надо подтвердить в правилах.",
+          "title": "Bytex Hackathon — $5 за отчёт о сборке, низкий порог",
+          "url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail"
         },
         {
           "isNew": true,
-          "meta": "$1 первый месяц · карта нужна · дедлайн 29.12.2026",
+          "meta": "€5–50 тыс. · дедлайн 03.01.2027 · Horizon Europe 60%",
           "score": 2,
-          "summary": "30 000 кредитов, около 30 минут TTS, коммерческая лицензия и Instant Voice Cloning; оформить до 29 декабря 2026, далее $6/мес. Карта нужна, из России практически потребуется зарубежная; не забудь отменить до второго месяца.",
-          "title": "ElevenLabs Starter — первый месяц за $1",
-          "url": "https://elevenlabs.io/pricing",
-          "vpn": true
+          "summary": "Гранты на open-source для открытого интернета и безопасности цепочек поставок, заявка до 03.01.2027. По теме — прямо твои сетевые инструменты, но минимум 60% средств должно уйти участникам из стран Horizon Europe: соло-заявителю из России путь фактически закрыт, вариант только с европейским партнёром.",
+          "title": "NLnet Restack / CodeSupply — гранты €5 000–50 000",
+          "url": "https://opportunitylab.net/nlnet-restack-codesupply-open-source-grants-2027/"
         }
       ],
       "title": "Халява"
@@ -242,56 +265,55 @@
       "items": [
         {
           "isNew": true,
+          "meta": "Reuters · 23.12.2026",
+          "score": 4,
+          "summary": "Два источника Reuters говорят, что Пекин рассматривает новые ограничения, включая возможный полный запрет, в ответ на принятый Конгрессом США закон о контроле поставок оборудования для чипов в Китай. Решение и затронутые рынки не подтверждены; приостановка прежних китайских мер истекает 10 января.",
+          "title": "Китай взвешивает широкие ограничения экспорта редкоземельных металлов",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+          "vpn": true
+        },
+        {
+          "isNew": true,
+          "meta": "Reuters · 23.12.2026",
+          "score": 4,
+          "summary": "Заместитель пресс-секретаря правительства Талибана заявил, что Пакистан разбомбил три гражданских дома, погибли не менее 12 человек, большинство — женщины и дети. Это заявление афганской стороны по предварительным данным; независимого подтверждения и реакции Пакистана в материале нет.",
+          "title": "Пакистанский авиаудар в Афганистане: Талибан заявляет о 12 погибших",
+          "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/",
+          "vpn": true
+        },
+        {
+          "isNew": true,
           "meta": "Reuters · 22.12.2026",
           "score": 4,
-          "summary": "Иран осудил то, что назвал американской атакой на автомобиль в Ираке; консульство в Басре сообщило о трёх погибших иранцах, иракская служба безопасности — о четырёх обгоревших телах. Премьер Ирака заявил об атаке дрона и приказал расследовать; Axios со ссылкой на американского чиновника сообщил об ударе США, официального подтверждения США нет.",
-          "title": "Иран осудил «атаку США» в Ираке, погибли трое иранцев",
-          "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+          "summary": "По данным минздрава хуситов, при атаке на лагерь в районе Бани-аль-Харис погибли не менее 17 и ранены 30 человек. Поддерживаемое Саудовской Аравией правительство Йемена заявило, что хуситская баллистическая ракета упала в этом районе; Reuters верифицировал место больницы на видео, но дату съёмки подтвердить не смог.",
+          "title": "Удар по лагерю под Саной: погибли не менее 17 человек",
+          "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
           "vpn": true
         },
         {
           "isNew": true,
-          "meta": "Reuters · 22.12.2026",
-          "score": 4,
-          "summary": "Трамп во вторник примет в Мар-а-Лаго Гади Айзенкота, вступившего в должность в декабре после победы над Нетаньяху. По словам Айзенкота, главная тема — Иран; также Газа, план Трампа из 20 пунктов, Сирия, Ливан и ежегодная военная помощь США Израилю в $3,8 млрд до 2028 года.",
-          "title": "Трамп и новый премьер Израиля Айзенкот впервые встретятся",
-          "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+          "meta": "Reuters · 23.12.2026",
+          "score": 3,
+          "summary": "Сторонники «Хезболлы» перекрыли дороги в Бейруте и других районах; источники Reuters в силовых структурах назвали это самой широкой мобилизацией за более чем три недели протестов. Движение требует отменить решение о суде над обвиняемыми в контрабанде взрывчатки и запрет его военной деятельности; кабинет заявляет, что решения не отменит.",
+          "title": "«Хезболла» усилила протесты в Ливане, дороги в Бейруте перекрыты",
+          "url": "https://www.reuters.com/world/middle-east/hezbollah-steps-up-anti-government-protests-lebanon-2026-12-23/",
           "vpn": true
         },
         {
           "isNew": true,
-          "meta": "Reuters · 21.12.2026",
+          "meta": "Reuters (перепубликация) · 23.12.2026",
           "score": 3,
-          "summary": "Совет Безопасности рекомендовал Кэтрин Поллард временным руководителем ООН до конца февраля: постоянные члены не договорились о преемнике Гутерриша, чей срок истекает 31 декабря. Reuters отмечает, что генсек никогда раньше не заканчивал срок без готового преемника.",
-          "title": "Совбез ООН рекомендовал временного руководителя после тупика",
-          "url": "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/",
-          "vpn": true
+          "summary": "Оползень у Сан-Габана перекрыл около 200 м шоссе, под завалами оказались десять машин, включая два автобуса; министр сообщил о 23 погибших и продолжающихся поисках. Число раненых расходится: местные власти говорили о 47, министр транспорта — о более чем 100. Власти связывают ливни с Эль-Ниньо.",
+          "title": "Оползень в Перу: погибли не менее 23 человек, в том числе пятеро детей",
+          "url": "https://www.virginradiodubai.com/trending/international-news/latest-landslide-in-southern-peru-kills-at-least-23-people/"
         },
         {
           "isNew": true,
-          "meta": "Reuters · 21.12.2026",
+          "meta": "Reuters · 23.12.2026",
           "score": 3,
-          "summary": "По сообщению KCNA, Ким Чен Ын на партийном совещании заявил о новых мерах по укреплению ядерной позиции без деталей. Глава МАГАТЭ в декабре оценил арсенал КНДР как приближающийся к 100 боеголовкам; Пхеньян такие оценки ранее называл неточными.",
-          "title": "КНДР приняла новые меры по усилению ядерных сил, заявил Ким",
-          "url": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
-          "vpn": true
-        },
-        {
-          "image": "https://businessmirror.com.ph/wp-content/uploads/2026/12/world02-122226.webp",
-          "isNew": true,
-          "meta": "AP · 21.12.2026",
-          "score": 3,
-          "summary": "Тедрос Адханом Гебрейесус заявил AP, что насилие на востоке ДР Конго подпитывает самую быстрорастущую вспышку Эболы в истории; предварительные результаты испытаний вакцины ожидаются в начале 2027 года. По данным правительства Конго, с мая заразились более 13 500 человек, половина умерла.",
-          "title": "Глава ВОЗ: насилие может затянуть вспышку Эболы в Конго",
-          "url": "https://businessmirror.com.ph/2026/12/21/who-chief-tells-ap-violence-means-congos-ebola-outbreak-could-last/"
-        },
-        {
-          "isNew": true,
-          "meta": "Reuters · 21.12.2026",
-          "score": 3,
-          "summary": "По данным властей Газы, трое человек, включая ребёнка, погибли при попадании снарядов по неработающему центру помощи UNRWA в Туффахе. UNRWA сообщило о двух снарядах по своему центру; армия Израиля заявила, что проверяет сообщение. Reuters не смог независимо проверить личности погибших.",
-          "title": "Снаряды попали по складу ООН в Газе, погибли трое",
-          "url": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/",
+          "summary": "Представитель семьи подтвердила Reuters, что актёр и оскароносный режиссёр умер от естественных причин. Reuters напоминает его роли «Грязного Гарри» и «Человека без имени».",
+          "title": "Умер Клинт Иствуд, ему было 96 лет",
+          "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/",
           "vpn": true
         }
       ],
@@ -303,60 +325,59 @@
       "items": [
         {
           "isNew": true,
-          "meta": "Reuters · 22.12.2026",
-          "score": 4,
-          "summary": "Минобороны России заявило, что поразило мост в Запорожье, грузовое судно в порту Черноморск и ещё одно судно на подходе к нему. Глава Запорожской ОВА сообщил о двух раненых и частичном восстановлении связи. Reuters не смог сразу независимо подтвердить сообщения; Москва отрицает намеренные удары по гражданским.",
-          "title": "Россия заявила об ударах по мосту в Запорожье и грузовым судам",
-          "url": "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/",
+          "meta": "Reuters · 23.12.2026 · время перемирия расходится с BBC",
+          "score": 5,
+          "summary": "По местным властям, в Запорожье погибли девять человек, в Киеве — двое, в Днепропетровской области от артиллерии и дронов — трое; Зеленский заявил о примерно 30 баллистических ракетах ночью и новом залпе крылатых ракет в среду. Минобороны РФ заявило об ударах по военным, энергетическим и портовым объектам; обе стороны отрицают удары по гражданским. Расхождение источников: Reuters пишет, что перемирие вступает в силу в 21:00 GMT 23.12, BBC — в 23:00 24.12.",
+          "title": "Массированный ракетный удар за часы до рождественского перемирия: не менее 14 погибших",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/",
           "vpn": true
         },
         {
           "isNew": true,
-          "meta": "Reuters · 21.12.2026",
+          "meta": "BBC · 23.12.2026",
           "score": 4,
-          "summary": "По сообщению «Укрэнерго», удары по энергетике в понедельник вызвали масштабные отключения, в частности в Сумской и Тернопольской областях; Зеленский призвал нарастить импорт электроэнергии. Глава МИД Украины Сибига заявил, что Россия систематически атакует мосты, транспорт, дома и энергетику Запорожья.",
-          "title": "Российские удары вызвали отключения света по Украине",
-          "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
-          "vpn": true
-        },
-        {
-          "isNew": true,
-          "meta": "OHCHR · 22.12.2026",
-          "score": 4,
-          "summary": "Мониторинговая миссия ООН заявила 22 декабря: с 1 июня по 30 ноября атаки в Запорожье убили не менее 117 гражданских и ранили 985 — более чем втрое больше, чем за тот же период 2025 года. Рост связывают с ракетами, дронами, планирующими бомбами и FPV; проверка декабрьских цифр продолжается.",
-          "title": "ООН: жертвы среди гражданских в Запорожье выросли втрое",
-          "url": "https://ukraine.ohchr.org/en/Intensifying-Russian-Attacks-Drive-Increase-in-Civilian-Casualties-in-Zaporizhzhia-City"
-        },
-        {
-          "isNew": true,
-          "meta": "Reuters · 21.12.2026",
-          "score": 4,
-          "summary": "Бывший главком Валерий Залужный подал в отставку с поста посла в Лондоне; публично ни он, ни Зеленский это не комментировали. Источник сообщил Reuters, что напряжение обострилось после отказа Залужного пообещать не баллотироваться; по данным КМИС, доверие к нему ~70% против ~60% у Зеленского.",
-          "title": "Зеленский может столкнуться с вызовом со стороны Залужного",
-          "url": "https://www.reuters.com/world/europe/ukraines-zelenskiy-could-face-new-challenge-rival-zaluzhnyi-2026-12-21/",
-          "vpn": true
-        },
-        {
-          "isNew": true,
-          "meta": "Reuters · 21.12.2026",
-          "score": 3,
-          "summary": "Reuters описывает эшелонированную линию обороны вдоль ~700 км границы: рвы, бетонные «ежи», подготовленные минные поля, ПВО и антидроновая оборона; к концу 2026 года должно быть прикрыто ~470 км. Россия, отмечает Reuters, неоднократно отрицала намерение нападать на члена НАТО.",
-          "title": "Польша укрепляет «Восточный щит» на границе с Россией и Беларусью",
-          "url": "https://www.reuters.com/business/aerospace-defense/poland-works-secure-natos-border-with-russian-exclave-2026-12-21/",
+          "summary": "Зеленский заявил, что FP-7 производства FirePoint поразила российскую военную базу в оккупированной части Херсонской области; производитель заявляет дальность до 250 км, независимого подтверждения удара нет. По словам назначенного Москвой губернатора Сальдо, 10 дронов ударили по мосту в Крым, движение приостановлено.",
+          "title": "Украина заявила о первом ударе собственной баллистической ракетой FP-7",
+          "url": "https://www.bbc.com/news/articles/cre33wvjq8qno?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
           "vpn": true
         },
         {
           "isNew": true,
           "meta": "Reuters · 22.12.2026",
+          "score": 4,
+          "summary": "Глава Еврокомиссии Урсула фон дер Ляйен объявила о переводе почти €10 млрд; по заявлению Комиссии, €8,37 млрд — на оборону и €1,45 млрд — макрофинансовая помощь на военные и бюджетные нужды и работу госслужб.",
+          "title": "ЕС переводит Украине почти €10 млрд",
+          "url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
+          "vpn": true
+        },
+        {
+          "isNew": true,
+          "meta": "Xinhua · 22.12.2026",
           "score": 3,
-          "summary": "Немецкий производитель разведывательных дронов, используемых украинскими силами, сообщил о новых инвестициях с оценкой $11 млрд, рост почти на 40% с июля. Сумма раунда и инвесторы не раскрыты, завершение ожидается в начале 2027 года.",
-          "title": "Quantum Systems оценила себя в $11 млрд после нового раунда",
-          "url": "https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/",
+          "summary": "Зеленский заявил, что обсудил с Трампом перемирие на Рождество и Новый год и дальнейшие обмены при содействии американской команды, рассчитывая вернуть ещё 700 украинцев. Дата обмена не названа — это заявление о подготовке, не состоявшийся обмен.",
+          "title": "Зеленский после звонка Трампу: готовят обмен ещё 700 пленных",
+          "url": "https://peoplesdaily.pdnews.cn/world/er/30053832720"
+        },
+        {
+          "isNew": true,
+          "meta": "ISW, пересказ DefenseHub · 22.12.2026",
+          "score": 3,
+          "summary": "ISW оценивает, что Россия усиливает кампанию дальних ударов по крупным мостам через Днепр, чтобы нарушить военную и гражданскую логистику, а недорогие квазикрылатые ракеты и модифицированные реактивные дроны позволяют поражать ранее труднодоступные цели. Это вторичный пересказ оценки ISW за 22.12, прямой текст в выдаче не нашёлся.",
+          "title": "ISW: Россия наращивает удары дешёвыми ракетами по мостам через Днепр",
+          "url": "https://defensehub.blog/2954-russian-offensive-campaign-assessment-december-22-"
+        },
+        {
+          "isNew": true,
+          "meta": "Reuters · 23.12.2026",
+          "score": 3,
+          "summary": "По заявлению ФСБ, Александр Андреев из Читы передавал через Telegram украинской СБУ информацию, помогшую кибератакам на госсайт и ресурсы регионального издания. Суд назначил 13 лет колонии строгого режима и два года ограничения свободы; это версия ФСБ, независимой проверки в материале нет.",
+          "title": "В России бывшего журналиста «Радио Свобода» приговорили к 13 годам",
+          "url": "https://www.reuters.com/business/media-telecom/russian-court-jails-ex-radio-free-europe-journalist-13-years-ukraine-related-2026-12-23/",
           "vpn": true
         }
       ],
       "title": "Война в Украине"
     }
   ],
-  "updated": "2026-12-22T15:55:00+03:00"
+  "updated": "2026-12-23T14:10:00+03:00"
 }
